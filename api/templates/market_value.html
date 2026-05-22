@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% set active_page = "market_value" %}
+
+{% block title %}Phân tích giá trị thị trường - PL Analytics{% endblock %}
+{% block page_title %}Phân tích giá trị thị trường{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    
+    <!-- Nhận định -->
+    <div class="insight-card">
+        <i class="fa-solid fa-lightbulb insight-icon"></i>
+        <p class="insight-text">
+            <strong>Bối cảnh phân tích:</strong> Giá trị thị trường thường bị lệch phải, nghĩa là một nhóm nhỏ cầu thủ hàng đầu có mức định giá rất cao so với phần còn lại. Log giá trị thị trường được dùng trong mô hình thống kê để phân tích ổn định và tuyến tính hơn.
+        </p>
+    </div>
+
+    <!-- Bộ lọc -->
+    <div class="filter-card">
+        <h6 class="mb-3"><i class="fa-solid fa-filter"></i> Lọc dữ liệu</h6>
+        <div class="row align-items-end">
+            <div class="col-md-2 mb-3 mb-md-0">
+                <label for="filter-season" class="form-label">Mùa giải</label>
+                <select id="filter-season" class="form-select form-select-sm">
+                    <option value="">Tất cả mùa giải</option>
+                </select>
+            </div>
+            <div class="col-md-3 mb-3 mb-md-0">
+                <label for="filter-team" class="form-label">Đội bóng</label>
+                <select id="filter-team" class="form-select form-select-sm">
+                    <option value="">Tất cả đội bóng</option>
+                </select>
+            </div>
+            <div class="col-md-2 mb-3 mb-md-0">
+                <label for="filter-position" class="form-label">Vị trí</label>
+                <select id="filter-position" class="form-select form-select-sm">
+                    <option value="">Tất cả vị trí</option>
+                </select>
+            </div>
+            <div class="col-md-3 mb-3 mb-md-0">
+                <label for="filter-cluster" class="form-label">Hồ sơ cầu thủ</label>
+                <select id="filter-cluster" class="form-select form-select-sm">
+                    <option value="">Tất cả nhóm</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <button id="btn-apply-filter" class="btn btn-primary btn-sm w-100">
+                    <i class="fa-solid fa-check"></i> Áp dụng bộ lọc
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ chính -->
+    <div class="row">
+        <!-- Biểu đồ scatter: G+A vs log giá trị thị trường -->
+        <div class="col-lg-7 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-scatter-chart"></i> Đóng góp bàn thắng vs định giá</h5>
+                <div id="chart-scatter" class="chart-container-large"></div>
+            </div>
+        </div>
+        
+        <!-- Biểu đồ cầu thủ giá trị cao nhất -->
+        <div class="col-lg-5 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-ranking-star"></i> Cầu thủ có giá trị cao nhất</h5>
+                <div id="chart-top-players" class="chart-container-large"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ bổ sung -->
+    <div class="row">
+        <!-- Biểu đồ bong bóng: tuổi vs giá trị vs G+A -->
+        <div class="col-lg-8 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-chart-bubble"></i> Tuổi vs định giá (kích thước bong bóng = G+A/90)</h5>
+                <div id="chart-bubble" class="chart-container"></div>
+            </div>
+        </div>
+        
+        <!-- Histogram phân bố -->
+        <div class="col-lg-4 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-chart-bar"></i> Phân bố log giá trị thị trường</h5>
+                <div id="chart-dist" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/market_value.js"></script>
+{% endblock %}

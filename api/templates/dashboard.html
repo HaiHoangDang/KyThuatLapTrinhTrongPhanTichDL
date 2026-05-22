@@ -1,0 +1,275 @@
+<!-- api/templates/dashboard.html -->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng điều khiển phân tích Premier League</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        href="/static/css/dashboard.css"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark px-4">
+        <span class="navbar-brand mb-0 h1">
+            Bảng điều khiển định giá cầu thủ Premier League
+        </span>
+    </nav>
+
+    <div class="container-fluid mt-4">
+
+        <section class="mb-4">
+            <h3>Tổng quan</h3>
+            <p class="text-muted">
+                Nguồn dữ liệu: Kho dữ liệu PostgreSQL và các kết quả phân tích từ notebook.
+            </p>
+
+            <div class="row g-3">
+                <div class="col-md-2">
+                    <div class="card kpi-card">
+                        <div class="card-body">
+                            <h6>Tổng bản ghi cầu thủ-mùa</h6>
+                            <h3 id="totalPlayerSeasons">-</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <div class="card kpi-card">
+                        <div class="card-body">
+                            <h6>Số cầu thủ</h6>
+                            <h3 id="uniquePlayers">-</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <div class="card kpi-card">
+                        <div class="card-body">
+                            <h6>Số đội bóng</h6>
+                            <h3 id="uniqueTeams">-</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card kpi-card">
+                        <div class="card-body">
+                            <h6>Giá trị thị trường TB</h6>
+                            <h3 id="avgMarketValue">-</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card kpi-card">
+                        <div class="card-body">
+                            <h6>Trung vị giá trị</h6>
+                            <h3 id="medianMarketValue">-</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h3>Bộ lọc</h3>
+
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <label class="form-label">Mùa giải</label>
+                    <select id="seasonFilter" class="form-select">
+                        <option value="">Tất cả mùa giải</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Đội bóng</label>
+                    <select id="teamFilter" class="form-select">
+                        <option value="">Tất cả đội bóng</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Vị trí</label>
+                    <select id="positionFilter" class="form-select">
+                        <option value="">Tất cả vị trí</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label">Nhóm</label>
+                    <select id="clusterFilter" class="form-select">
+                        <option value="">Tất cả nhóm</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="applyFiltersBtn" class="btn btn-primary mt-3">
+                Áp dụng bộ lọc
+            </button>
+        </section>
+
+        <section class="mb-5">
+            <h3>Tổng quan giá trị thị trường</h3>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="chart-card">
+                        <canvas id="marketValueByPositionChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="chart-card">
+                        <canvas id="marketValueByClusterChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h3>Phân tích tương quan</h3>
+
+            <div class="row">
+                <div class="col-md-7">
+                    <div class="chart-card">
+                        <canvas id="correlationChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="col-md-5">
+                    <div class="table-card">
+                        <h5>Tương quan theo nhóm đặc trưng</h5>
+                        <table id="featureGroupTable" class="display table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Nhóm đặc trưng</th>
+                                    <th>Tương quan tuyệt đối TB</th>
+                                    <th>Đặc trưng nổi bật</th>
+                                    <th>Tương quan đặc trưng nổi bật</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h3>Bảng hiệu suất cầu thủ</h3>
+
+            <div class="table-card">
+                <table id="playersTable" class="display table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Cầu thủ</th>
+                            <th>Đội bóng</th>
+                            <th>Mùa giải</th>
+                            <th>Vị trí</th>
+                            <th>Tuổi</th>
+                            <th>Nhóm</th>
+                            <th>Bàn thắng</th>
+                            <th>Kiến tạo</th>
+                            <th>G+A/90</th>
+                            <th>Số 90 phút</th>
+                            <th>Giá trị thị trường</th>
+                        </tr>
+                    </thead>
+                    <tbody id="playersTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h3>Tổng quan nhóm cầu thủ</h3>
+
+            <div class="table-card">
+                <table id="clusterSummaryTable" class="display table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Nhóm</th>
+                            <th>Bản ghi cầu thủ-mùa</th>
+                            <th>Số cầu thủ</th>
+                            <th>Giá trị TB</th>
+                            <th>Trung vị giá trị</th>
+                            <th>G+A/90 TB</th>
+                            <th>Đóng góp phòng ngự TB</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h3>Gợi ý tuyển trạch</h3>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="table-card">
+                        <h5>Cầu thủ có thể đang bị định giá thấp</h5>
+                        <table id="undervaluedTable" class="display table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Cầu thủ</th>
+                                    <th>Đội bóng</th>
+                                    <th>Vị trí</th>
+                                    <th>Nhóm</th>
+                                    <th>Giá trị</th>
+                                    <th>Kỳ vọng</th>
+                                    <th>Chênh lệch</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="table-card">
+                        <h5>Cầu thủ có thể đang bị định giá cao</h5>
+                        <table id="overvaluedTable" class="display table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Cầu thủ</th>
+                                    <th>Đội bóng</th>
+                                    <th>Vị trí</th>
+                                    <th>Nhóm</th>
+                                    <th>Giá trị</th>
+                                    <th>Kỳ vọng</th>
+                                    <th>Chênh lệch</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

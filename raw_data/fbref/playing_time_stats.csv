@@ -1,0 +1,685 @@
+﻿league,season,team,player,nation,pos,age,born,Playing Time,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success
+,,,,,,,,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off
+ENG-Premier League,2526,Arsenal,Andre Annous,ENG,FW,18-133,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Arsenal,Ben White,ENG,DF,28-214,1997,11,675,61,21.4,7.5,8,77,4,3,19,17,1.73,10,6,4,0.53,-0.81
+ENG-Premier League,2526,Arsenal,Bukayo Saka,ENG,"FW,MF",24-247,2001,29,2053,71,65.2,22.8,23,82,14,6,27,0,2.31,45,16,29,1.27,0.29
+ENG-Premier League,2526,Arsenal,Christian Nørgaard,DEN,MF,32-061,1994,6,61,10,1.9,0.7,0,,0,6,10,21,3.0,2,1,1,1.48,0.31
+ENG-Premier League,2526,Arsenal,Cristhian Mosquera,ESP,DF,21-317,2004,17,769,45,24.4,8.5,7,71,3,10,28,11,2.0,13,7,6,0.7,-0.62
+ENG-Premier League,2526,Arsenal,David Raya,ESP,GK,30-237,1995,35,3150,90,100.0,35.0,35,90,35,0,,0,2.17,67,26,41,1.17,
+ENG-Premier League,2526,Arsenal,Declan Rice,ENG,MF,27-116,1999,34,2914,86,92.5,32.4,33,88,27,1,23,0,2.15,60,25,35,1.08,-1.21
+ENG-Premier League,2526,Arsenal,Eberechi Eze,ENG,"MF,FW",27-315,1998,29,1658,57,52.6,18.4,19,74,5,10,25,4,2.0,36,13,23,1.25,0.16
+ENG-Premier League,2526,Arsenal,Ethan Nwaneri,ENG,MF,19-050,2007,6,171,29,5.4,1.9,0,,0,6,29,11,2.67,8,0,8,4.21,3.21
+ENG-Premier League,2526,Arsenal,Gabriel Jesus,BRA,FW,29-037,1997,13,355,27,11.3,3.9,2,58,0,11,22,9,2.08,6,6,0,0.0,-1.32
+ENG-Premier League,2526,Arsenal,Gabriel Magalhães,BRA,DF,28-142,1997,29,2526,87,80.2,28.1,28,90,27,1,20,0,2.17,53,19,34,1.21,0.2
+ENG-Premier League,2526,Arsenal,Gabriel Martinelli,BRA,"FW,MF",24-326,2001,28,990,35,31.4,11.0,10,61,1,18,21,5,2.14,20,7,13,1.18,0.02
+ENG-Premier League,2526,Arsenal,Jakub Kiwior,POL,"DF,MF",26-084,2000,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Arsenal,Jurriën Timber,NED,DF,24-327,2001,30,2454,82,77.9,27.3,28,85,23,2,34,0,2.23,51,20,31,1.14,-0.16
+ENG-Premier League,2526,Arsenal,Kai Havertz,GER,"MF,FW",26-333,1999,9,440,49,14.0,4.9,6,60,1,3,26,2,2.33,7,3,4,0.82,-0.41
+ENG-Premier League,2526,Arsenal,Kepa Arrizabalaga,ESP,GK,31-219,1994,0,,,,,0,,0,0,,35,,,,,,
+ENG-Premier League,2526,Arsenal,Leandro Trossard,BEL,"FW,MF",31-157,1994,29,1821,63,57.8,20.2,19,80,4,10,30,3,2.17,40,15,25,1.24,0.15
+ENG-Premier League,2526,Arsenal,Marli Salmon,ENG,DF,16-254,2009,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Arsenal,Martin Ødegaard,NOR,MF,27-144,1998,22,1256,57,39.9,14.0,15,71,7,7,27,0,2.09,27,13,14,1.0,-0.28
+ENG-Premier League,2526,Arsenal,Martín Zubimendi,ESP,MF,27-097,1999,35,2862,82,90.9,31.8,33,84,21,2,44,0,2.17,55,24,31,0.97,-2.15
+ENG-Premier League,2526,Arsenal,Max Dowman,ENG,MF,16-130,2009,5,96,19,3.0,1.1,0,,0,5,19,9,1.8,3,1,2,1.87,0.73
+ENG-Premier League,2526,Arsenal,Mikel Merino,ESP,"MF,FW",29-322,1996,21,1007,48,32.0,11.2,10,77,5,11,22,2,2.19,22,9,13,1.16,-0.01
+ENG-Premier League,2526,Arsenal,Myles Lewis-Skelly,ENG,"DF,MF",19-226,2006,17,511,30,16.2,5.7,3,83,2,14,19,17,2.41,13,7,6,1.06,-0.14
+ENG-Premier League,2526,Arsenal,Noni Madueke,ENG,"FW,MF",24-061,2002,24,1118,47,35.5,12.4,15,63,0,9,19,5,1.88,21,9,12,0.97,-0.32
+ENG-Premier League,2526,Arsenal,Piero Hincapié,ECU,DF,24-121,2002,23,1683,73,53.4,18.7,19,85,14,4,17,4,2.26,39,18,21,1.12,-0.1
+ENG-Premier League,2526,Arsenal,Riccardo Calafiori,ITA,DF,23-356,2002,23,1538,67,48.8,17.1,19,78,7,4,14,2,2.3,30,8,22,1.29,0.23
+ENG-Premier League,2526,Arsenal,Viktor Gyökeres,SWE,FW,27-340,1998,33,2108,64,66.9,23.4,25,75,9,8,29,0,2.18,50,13,37,1.58,1.23
+ENG-Premier League,2526,Arsenal,William Saliba,FRA,DF,25-047,2001,29,2434,84,77.3,27.0,28,85,26,1,45,0,2.24,58,20,38,1.41,1.03
+ENG-Premier League,2526,Aston Villa,Alysson Edward,BRA,MF,20-005,2006,3,49,16,1.6,0.5,0,,0,3,16,0,1.0,1,2,-1,-1.84,-1.98
+ENG-Premier League,2526,Aston Villa,Amadou Onana,BEL,MF,24-267,2001,24,1740,73,55.2,19.3,21,81,11,3,16,1,1.92,28,26,2,0.1,-0.02
+ENG-Premier League,2526,Aston Villa,Andrés García,ESP,DF,23-092,2003,5,41,8,1.3,0.5,0,,0,5,8,8,1.0,2,2,0,0.0,-0.12
+ENG-Premier League,2526,Aston Villa,Benjamin Broggio,ENG,MF,19-101,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Aston Villa,Boubacar Kamara,FRA,MF,26-168,1999,18,1411,78,44.8,15.7,17,82,9,1,19,0,2.33,26,15,11,0.7,1.06
+ENG-Premier League,2526,Aston Villa,Bradley Burrowes,ENG,MF,18-067,2008,1,17,17,0.5,0.2,0,,0,1,17,2,0.0,0,1,-1,-5.29,-5.44
+ENG-Premier League,2526,Aston Villa,Donyell Malen,NED,"FW,MF",27-121,1999,21,656,31,20.8,7.3,5,71,0,16,19,0,2.05,11,10,1,0.14,0.03
+ENG-Premier League,2526,Aston Villa,Douglas Luiz,BRA,MF,28-001,1998,10,520,52,16.5,5.8,6,76,1,4,16,2,0.9,3,6,-3,-0.52,-0.76
+ENG-Premier League,2526,Aston Villa,Emi Buendía,ARG,MF,29-136,1996,33,1564,47,49.7,17.4,19,66,2,14,23,1,1.73,16,22,-6,-0.35,-0.91
+ENG-Premier League,2526,Aston Villa,Emiliano Martínez,ARG,GK,33-250,1992,30,2655,89,84.3,29.5,30,89,29,0,,0,1.67,40,35,5,0.17,0.35
+ENG-Premier League,2526,Aston Villa,Evann Guessand,CIV,MF,24-313,2001,13,588,45,18.7,6.5,6,67,0,7,27,5,1.77,9,10,-1,-0.15,-0.33
+ENG-Premier League,2526,Aston Villa,Ezri Konsa,ENG,DF,28-199,1997,32,2855,89,90.6,31.7,32,89,31,0,,2,1.78,46,40,6,0.19,0.8
+ENG-Premier League,2526,Aston Villa,George Hemmings,ENG,MF,19-067,2007,2,27,14,0.9,0.3,0,,0,2,14,9,0.0,1,0,1,3.33,3.25
+ENG-Premier League,2526,Aston Villa,Harvey Elliott,ENG,MF,23-036,2003,4,112,28,3.6,1.2,1,45,0,3,22,4,1.25,2,2,0,0.0,-0.12
+ENG-Premier League,2526,Aston Villa,Ian Maatsen,NED,DF,24-061,2002,27,1436,53,45.6,16.0,15,82,7,12,18,8,1.63,24,23,1,0.06,-0.09
+ENG-Premier League,2526,Aston Villa,Jadon Sancho,ENG,MF,26-046,2000,22,875,40,27.8,9.7,9,67,0,13,21,5,1.68,12,9,3,0.31,0.27
+ENG-Premier League,2526,Aston Villa,Jamaldeen Jimoh,ENG,MF,19-220,2006,1,9,9,0.3,0.1,0,,0,1,9,8,0.0,1,0,1,10.0,9.91
+ENG-Premier League,2526,Aston Villa,James Wright,ENG,GK,21-159,2004,0,,,,,0,,0,0,,7,,,,,,
+ENG-Premier League,2526,Aston Villa,John McGinn,SCO,MF,31-204,1994,27,1959,73,62.2,21.8,26,74,6,1,45,0,1.85,31,25,6,0.28,0.43
+ENG-Premier League,2526,Aston Villa,Lamare Bogarde,NED,"MF,DF",22-125,2004,26,970,37,30.8,10.8,10,80,4,16,11,9,1.58,14,16,-2,-0.19,-0.43
+ENG-Premier League,2526,Aston Villa,Leon Bailey,JAM,MF,28-274,1997,11,363,33,11.5,4.0,2,61,0,9,27,2,1.0,6,8,-2,-0.5,-0.69
+ENG-Premier League,2526,Aston Villa,Leon Routh,ENG,DF,18-161,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Aston Villa,Lucas Digne,FRA,DF,32-294,1993,29,1745,60,55.4,19.4,20,80,9,9,16,6,1.76,25,21,4,0.21,0.21
+ENG-Premier League,2526,Aston Villa,Marco Bizot,NED,GK,35-061,1991,6,495,83,15.7,5.5,5,90,5,1,45,28,1.5,8,9,-1,-0.18,-0.35
+ENG-Premier League,2526,Aston Villa,Matty Cash,POL,DF,28-276,1997,32,2800,88,88.9,31.1,32,88,25,0,,0,1.72,43,34,9,0.29,1.57
+ENG-Premier League,2526,Aston Villa,Morgan Rogers,ENG,MF,23-288,2002,35,3100,89,98.4,34.4,35,89,30,0,,0,1.66,47,44,3,0.09,-1.71
+ENG-Premier League,2526,Aston Villa,Ollie Watkins,ENG,FW,30-131,1995,34,2569,76,81.6,28.5,30,81,10,4,33,0,1.71,40,33,7,0.25,0.71
+ENG-Premier League,2526,Aston Villa,Pau Torres,ESP,DF,29-114,1997,19,1568,83,49.8,17.4,17,88,14,2,38,10,1.79,24,17,7,0.4,0.57
+ENG-Premier League,2526,Aston Villa,Ronnie Hollingshead,WAL,GK,21-243,2004,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Aston Villa,Ross Barkley,ENG,MF,32-156,1993,18,648,36,20.6,7.2,5,75,0,13,21,1,1.67,11,10,1,0.14,0.03
+ENG-Premier League,2526,Aston Villa,Sam Proctor,ENG,GK,19-140,2006,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Aston Villa,Samuel Iling-Junior,ENG,MF,22-218,2003,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Aston Villa,Tammy Abraham,ENG,FW,28-220,1997,12,286,24,9.1,3.2,2,75,1,10,14,0,1.0,4,8,-4,-1.26,-1.51
+ENG-Premier League,2526,Aston Villa,Theodore Carroll,ENG,MF,19-049,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Aston Villa,Travis Patterson,ENG,DF,20-216,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Aston Villa,Triston Rowe,ENG,DF,19-357,2006,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Aston Villa,Tyrone Mings,ENG,DF,33-058,1993,15,1144,76,36.3,12.7,13,85,12,2,17,6,1.13,12,20,-8,-0.63,-1.17
+ENG-Premier League,2526,Aston Villa,Victor Lindelöf,SWE,DF,31-297,1994,14,758,54,24.1,8.4,8,90,8,6,6,17,2.14,15,12,3,0.36,0.32
+ENG-Premier League,2526,Aston Villa,Youri Tielemans,BEL,MF,29-003,1997,22,1665,76,52.9,18.5,19,84,13,3,22,0,1.82,26,24,2,0.11,-0.01
+ENG-Premier League,2526,Bournemouth,Adam Smith,ENG,DF,35-011,1991,20,899,45,27.7,10.0,12,71,5,8,7,11,1.5,16,15,1,0.1,-0.02
+ENG-Premier League,2526,Bournemouth,Adrien Truffert,FRA,DF,24-171,2001,36,3199,89,98.7,35.5,36,89,34,0,,0,1.53,56,49,7,0.2,6.78
+ENG-Premier League,2526,Bournemouth,Alex Scott,ENG,MF,22-262,2003,36,2759,77,85.2,30.7,33,80,18,3,39,0,1.53,49,41,8,0.26,1.01
+ENG-Premier League,2526,Bournemouth,Alex Tóth,HUN,MF,20-199,2005,8,84,11,2.6,0.9,1,57,0,7,4,6,2.5,2,2,0,0.0,-0.11
+ENG-Premier League,2526,Bournemouth,Amine Adli,MAR,MF,26-000,2000,30,1076,36,33.2,12.0,10,73,2,20,17,5,1.5,18,17,1,0.08,-0.04
+ENG-Premier League,2526,Bournemouth,Antoine Semenyo,GHA,MF,26-123,2000,20,1798,90,55.5,20.0,20,90,18,0,,0,1.25,31,38,-7,-0.35,-1.04
+ENG-Premier League,2526,Bournemouth,Bafodé Diakité,FRA,DF,25-124,2001,18,1277,71,39.4,14.2,15,84,13,3,6,17,1.28,21,27,-6,-0.42,-0.88
+ENG-Premier League,2526,Bournemouth,Ben Gannon-Doak,SCO,MF,20-180,2005,7,79,11,2.4,0.9,0,,0,7,11,10,1.71,5,1,4,4.56,4.56
+ENG-Premier League,2526,Bournemouth,Ben Winterburn,ENG,MF,21-248,2004,1,7,7,0.2,0.1,0,,0,1,7,0,0.0,0,2,-2,-25.71,-25.88
+ENG-Premier League,2526,Bournemouth,Charlie Stevens,WAL,MF,18-344,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Bournemouth,Christos Mandas,GRE,GK,24-235,2001,0,,,,,0,,0,0,,13,,,,,,
+ENG-Premier League,2526,Bournemouth,David Brooks,WAL,MF,28-306,1997,30,1197,40,36.9,13.3,13,67,0,17,19,1,1.53,21,19,2,0.15,0.06
+ENG-Premier League,2526,Bournemouth,Dominic Sadi,ENG,MF,22-250,2003,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Bournemouth,Eli Junior Kroupi,FRA,"MF,FW",19-321,2006,31,1525,49,47.1,16.9,19,70,0,12,16,5,1.48,29,20,9,0.53,0.79
+ENG-Premier League,2526,Bournemouth,Enes Ünal,TUR,FW,29-000,1997,21,212,10,6.5,2.4,0,,0,21,10,4,1.71,8,2,6,2.55,2.61
+ENG-Premier League,2526,Bournemouth,Evanilson,BRA,FW,26-216,1999,34,2582,76,79.7,28.7,30,81,9,4,36,0,1.5,41,39,2,0.07,-0.2
+ENG-Premier League,2526,Bournemouth,Fraser Forster,ENG,GK,38-054,1988,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Bournemouth,Hamed Junior Traorè,CIV,MF,26-083,2000,1,17,17,0.5,0.2,0,,0,1,17,0,0.0,1,2,-1,-5.29,-5.43
+ENG-Premier League,2526,Bournemouth,James Hill,ENG,DF,24-120,2002,27,1926,71,59.4,21.4,20,88,18,7,23,5,1.81,32,22,10,0.47,0.88
+ENG-Premier League,2526,Bournemouth,Julian Araujo,MEX,DF,24-270,2001,0,,,,,0,,0,0,,8,,,,,,
+ENG-Premier League,2526,Bournemouth,Julio Soler,ARG,DF,21-083,2005,3,35,12,1.1,0.4,0,,0,3,12,14,1.0,0,2,-2,-5.14,-5.31
+ENG-Premier League,2526,Bournemouth,Justin Kluivert,NED,MF,27-005,1999,18,919,51,28.4,10.2,10,72,0,8,25,1,1.22,16,18,-2,-0.2,-0.43
+ENG-Premier League,2526,Bournemouth,Lewis Cook,ENG,"MF,DF",29-096,1997,16,872,55,26.9,9.7,8,90,8,8,19,1,1.44,15,17,-2,-0.21,-0.43
+ENG-Premier League,2526,Bournemouth,Malcom Dacosta,ECU,MF,18-023,2008,0,,,,,0,,0,0,,6,,,,,,
+ENG-Premier League,2526,Bournemouth,Marcos Senesi,ARG,DF,29-000,1997,35,3108,89,95.9,34.5,35,89,33,0,,0,1.57,54,51,3,0.09,-0.59
+ENG-Premier League,2526,Bournemouth,Marcus Tavernier,ENG,MF,27-049,1999,32,2551,80,78.7,28.3,29,85,13,3,24,0,1.41,43,42,1,0.04,-0.36
+ENG-Premier League,2526,Bournemouth,Philip Billing,DEN,MF,29-333,1996,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Bournemouth,Rayan,BRA,MF,19-280,2006,13,956,74,29.5,10.6,11,83,2,2,24,0,1.92,14,9,5,0.47,0.51
+ENG-Premier League,2526,Bournemouth,Remy Rees-Dottin,ENG,FW,20-065,2006,0,,,,,0,,0,0,,7,,,,,,
+ENG-Premier League,2526,Bournemouth,Romain Faivre,FRA,MF,27-300,1998,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Bournemouth,Ryan Christie,SCO,MF,31-077,1995,26,993,38,30.6,11.0,9,65,0,17,24,1,1.77,16,14,2,0.18,0.1
+ENG-Premier League,2526,Bournemouth,Tyler Adams,USA,MF,27-085,1999,23,1593,69,49.2,17.7,19,78,8,4,28,1,1.57,23,26,-3,-0.17,-0.55
+ENG-Premier League,2526,Bournemouth,Veljko Milosavljević,SRB,DF,18-316,2007,7,368,53,11.4,4.1,4,90,4,3,3,15,1.86,5,6,-1,-0.24,-0.4
+ENG-Premier League,2526,Bournemouth,Will Dennis,ENG,GK,25-304,2000,0,,,,,0,,0,0,,19,,,,,,
+ENG-Premier League,2526,Bournemouth,Álex Jiménez,ESP,"DF,MF",21-002,2005,31,2317,75,71.5,25.7,26,84,12,5,29,1,1.48,41,38,3,0.12,0.02
+ENG-Premier League,2526,Bournemouth,Đorđe Petrović,SRB,GK,26-214,1999,36,3240,90,100.0,36.0,36,90,36,0,,0,1.53,56,52,4,0.11,
+ENG-Premier League,2526,Brentford,Aaron Hickey,SCO,"DF,MF",23-334,2002,20,660,33,20.4,7.3,8,68,1,12,10,7,1.5,8,9,-1,-0.14,-0.28
+ENG-Premier League,2526,Brentford,Antoni Milambo,NED,MF,21-037,2005,1,45,45,1.4,0.5,1,45,0,0,,3,0.0,0,3,-3,-6.0,-6.17
+ENG-Premier League,2526,Brentford,Benjamin Arthur,ENG,DF,20-213,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Brentford,Caoimhín Kelleher,IRL,GK,27-168,1998,35,3150,90,97.2,35.0,35,90,35,0,,0,1.37,48,46,2,0.06,-0.94
+ENG-Premier League,2526,Brentford,Conor McManus,,DF,,,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brentford,Dango Ouattara,BFA,MF,24-088,2002,30,2096,70,64.7,23.3,23,84,10,7,25,0,1.27,32,32,0,0.0,-0.24
+ENG-Premier League,2526,Brentford,Ellery Balcombe,ENG,GK,26-207,1999,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brentford,Ethan Pinnock,JAM,DF,32-346,1993,4,318,80,9.8,3.5,4,80,1,0,,30,0.5,2,5,-3,-0.85,-1.03
+ENG-Premier League,2526,Brentford,Fabio Carvalho,POR,MF,23-253,2002,6,102,17,3.1,1.1,1,90,1,5,2,4,0.17,2,4,-2,-1.76,-1.91
+ENG-Premier League,2526,Brentford,Frank Onyeka,NGA,MF,28-129,1998,6,92,15,2.8,1.0,0,,0,6,15,10,1.5,3,2,1,0.98,0.92
+ENG-Premier League,2526,Brentford,Gustavo Nunes,BRA,MF,20-171,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Brentford,Hákon Valdimarsson,ISL,GK,24-209,2001,1,90,90,2.8,1.0,1,90,1,0,,35,3.0,4,3,1,1.0,0.94
+ENG-Premier League,2526,Brentford,Igor Thiago,BRA,FW,24-318,2001,36,3102,86,95.7,34.5,35,88,28,1,31,0,1.42,49,46,3,0.09,0.09
+ENG-Premier League,2526,Brentford,Jordan Henderson,ENG,MF,35-327,1990,30,1832,61,56.5,20.4,21,80,10,9,17,1,1.43,27,27,0,0.0,-0.19
+ENG-Premier League,2526,Brentford,Josh Dasilva,ENG,MF,27-199,1998,1,1,1,0.0,0.0,0,,0,1,1,2,3.0,0,0,0,0.0,-0.08
+ENG-Premier League,2526,Brentford,Joshua Stephenson,,MF,,,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Brentford,Kaye Furo,BEL,FW,19-093,2007,1,1,1,0.0,0.0,0,,0,1,1,10,3.0,0,0,0,0.0,-0.08
+ENG-Premier League,2526,Brentford,Keane Lewis-Potter,ENG,"DF,MF",25-077,2001,34,1794,53,55.4,19.9,20,80,9,14,14,2,1.41,25,29,-4,-0.2,-0.64
+ENG-Premier League,2526,Brentford,Kevin Schade,GER,"MF,FW",24-164,2001,33,2627,80,81.1,29.2,31,82,17,2,45,0,1.39,39,33,6,0.21,0.65
+ENG-Premier League,2526,Brentford,Kristoffer Ajer,NOR,DF,28-023,1998,26,1729,67,53.4,19.2,19,84,13,7,20,8,1.38,28,30,-2,-0.1,-0.4
+ENG-Premier League,2526,Brentford,Luka Bentt,BEL,MF,18-221,2007,0,,,,,0,,0,0,,8,,,,,,
+ENG-Premier League,2526,Brentford,Mads Roerslev,DEN,"DF,MF",26-320,1999,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brentford,Mathias Jensen,DEN,MF,30-129,1996,34,2103,62,64.9,23.4,24,82,13,10,13,2,1.5,33,30,3,0.13,0.13
+ENG-Premier League,2526,Brentford,Michael Kayode,ITA,DF,21-304,2004,35,3078,88,95.0,34.2,35,88,29,0,,0,1.46,51,46,5,0.15,1.26
+ENG-Premier League,2526,Brentford,Mikkel Damsgaard,DEN,MF,25-311,2000,31,1956,63,60.4,21.7,23,77,8,8,22,2,1.45,35,30,5,0.23,0.37
+ENG-Premier League,2526,Brentford,Myles Peart-Harris,ENG,MF,23-234,2002,1,1,1,0.0,0.0,0,,0,1,1,4,3.0,0,0,0,0.0,-0.08
+ENG-Premier League,2526,Brentford,Nathan Collins,IRL,DF,25-010,2001,33,2795,85,86.3,31.1,30,90,30,3,32,3,1.33,43,41,2,0.06,-0.14
+ENG-Premier League,2526,Brentford,Ollie Shield,ENG,MF,19-227,2006,0,,,,,0,,0,0,,7,,,,,,
+ENG-Premier League,2526,Brentford,Reiss Nelson,ENG,"FW,MF",26-151,1999,9,124,14,3.8,1.4,0,,0,9,14,13,1.67,7,2,5,3.63,3.69
+ENG-Premier League,2526,Brentford,Rico Henry,JAM,DF,28-306,1997,25,1328,53,41.0,14.8,14,80,6,11,19,4,1.64,28,22,6,0.41,0.55
+ENG-Premier League,2526,Brentford,Riley Owen,ENG,MF,20-259,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brentford,Romelle Donovan,ENG,FW,19-161,2006,4,41,10,1.3,0.5,0,,0,4,10,18,1.5,2,0,2,4.39,4.36
+ENG-Premier League,2526,Brentford,Sepp van den Berg,NED,DF,24-141,2001,30,2664,89,82.2,29.6,29,90,29,1,54,5,1.37,41,40,1,0.03,-0.28
+ENG-Premier League,2526,Brentford,Vitaly Janelt,GER,MF,28-000,1998,23,1291,56,39.8,14.3,13,83,10,10,21,3,1.43,24,18,6,0.42,0.56
+ENG-Premier League,2526,Brentford,Yehor Yarmoliuk,UKR,MF,22-070,2004,36,2571,71,79.4,28.6,29,82,15,7,26,0,1.42,40,40,0,0.0,-0.4
+ENG-Premier League,2526,Brentford,Yunus Emre Konak,TUR,MF,20-120,2006,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Brighton,Bart Verbruggen,NED,GK,23-265,2002,36,3240,90,100.0,36.0,36,90,36,0,,0,1.47,52,42,10,0.28,
+ENG-Premier League,2526,Brighton,Brajan Gruda,GER,MF,21-344,2004,18,719,40,22.2,8.0,8,69,0,10,17,1,1.28,14,11,3,0.38,0.13
+ENG-Premier League,2526,Brighton,Carlos Baleba,CMR,MF,22-127,2004,29,1539,53,47.5,17.1,22,66,3,7,13,1,1.48,20,20,0,0.0,-0.53
+ENG-Premier League,2526,Brighton,Charalampos Kostoulas,GRE,FW,18-345,2007,19,328,17,10.1,3.6,2,76,0,17,10,8,1.0,8,8,0,0.0,-0.31
+ENG-Premier League,2526,Brighton,Charlie Tasker,ENG,DF,20-075,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brighton,Danny Welbeck,ENG,FW,35-165,1990,35,2136,61,65.9,23.7,24,81,7,11,18,0,1.49,33,25,8,0.34,0.17
+ENG-Premier League,2526,Brighton,Diego Coppola,ITA,DF,22-133,2003,5,194,39,6.0,2.2,2,88,1,3,6,17,1.6,1,3,-2,-0.93,-1.28
+ENG-Premier League,2526,Brighton,Diego Gómez,PAR,"MF,FW",23-044,2003,30,2036,68,62.8,22.6,25,76,2,5,28,0,1.5,26,25,1,0.04,-0.63
+ENG-Premier League,2526,Brighton,Ferdi Kadioglu,TUR,"DF,MF",26-215,1999,35,2953,84,91.1,32.8,32,89,28,3,38,1,1.43,46,37,9,0.27,-0.04
+ENG-Premier League,2526,Brighton,Freddie Simmonds,ENG,DF,18-062,2008,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Brighton,Georginio Rutter,FRA,"MF,FW",24-020,2002,30,1743,58,53.8,19.4,20,78,4,10,19,4,1.47,27,19,8,0.41,0.29
+ENG-Premier League,2526,Brighton,Harry Howell,ENG,MF,18-020,2008,3,94,31,2.9,1.0,1,70,0,2,12,4,0.0,0,2,-2,-1.91,-2.26
+ENG-Premier League,2526,Brighton,Igor,BRA,DF,28-092,1998,0,,,,,0,,0,0,,6,,,,,,
+ENG-Premier League,2526,Brighton,Jack Hinshelwood,ENG,MF,21-029,2005,25,1587,63,49.0,17.6,18,76,4,7,32,2,1.44,23,20,3,0.17,-0.21
+ENG-Premier League,2526,Brighton,James Milner,ENG,MF,40-126,1986,19,726,38,22.4,8.1,6,79,1,13,19,7,1.47,16,14,2,0.25,-0.04
+ENG-Premier League,2526,Brighton,Jan Paul van Hecke,NED,DF,25-336,2000,34,3030,89,93.5,33.7,34,89,33,0,,0,1.53,52,40,12,0.36,1.21
+ENG-Premier League,2526,Brighton,Jason Steele,ENG,GK,35-265,1990,0,,,,,0,,0,0,,36,,,,,,
+ENG-Premier League,2526,Brighton,Joe Knight,ENG,MF,20-231,2005,1,1,1,0.0,0.0,0,,0,1,1,4,3.0,0,0,0,0.0,-0.28
+ENG-Premier League,2526,Brighton,Joël Veltman,NED,DF,34-115,1992,23,993,43,30.6,11.0,8,86,7,15,21,8,1.83,18,12,6,0.54,0.38
+ENG-Premier League,2526,Brighton,Kaoru Mitoma,JPN,"MF,FW",28-355,1997,25,1721,69,53.1,19.1,19,82,10,6,28,0,1.4,24,20,4,0.21,-0.15
+ENG-Premier League,2526,Brighton,Lewis Dunk,ENG,DF,34-170,1991,31,2658,86,82.0,29.5,29,90,29,2,24,1,1.45,44,36,8,0.27,-0.04
+ENG-Premier League,2526,Brighton,Mats Wieffer,NED,DF,26-175,1999,25,1813,73,56.0,20.1,22,78,13,3,29,0,1.6,31,23,8,0.4,0.27
+ENG-Premier League,2526,Brighton,Matt O'Riley,DEN,MF,25-170,2000,6,204,34,6.3,2.3,2,89,1,4,7,5,1.33,2,3,-1,-0.44,-0.77
+ENG-Premier League,2526,Brighton,Maxim De Cuyper,BEL,"DF,MF",25-139,2000,28,1280,46,39.5,14.2,15,70,4,13,18,6,1.5,21,20,1,0.07,-0.34
+ENG-Premier League,2526,Brighton,Nehemiah Oriola,ENG,MF,18-333,2007,1,1,1,0.0,0.0,0,,0,1,1,6,3.0,0,0,0,0.0,-0.28
+ENG-Premier League,2526,Brighton,Olivier Boscagli,FRA,DF,28-173,1997,12,802,67,24.8,8.9,9,85,7,3,13,24,1.08,11,10,1,0.11,-0.22
+ENG-Premier League,2526,Brighton,Pascal Groß,GER,MF,34-329,1991,17,1456,86,44.9,16.2,16,90,14,1,20,0,1.65,22,13,9,0.56,0.51
+ENG-Premier League,2526,Brighton,Solly March,ENG,MF,31-294,1994,2,8,4,0.2,0.1,0,,0,2,4,2,3.0,0,0,0,0.0,-0.28
+ENG-Premier League,2526,Brighton,Stefanos Tzimas,GRE,FW,20-124,2006,9,139,15,4.3,1.5,1,23,0,8,15,2,1.56,7,2,5,3.24,3.09
+ENG-Premier League,2526,Brighton,Tom Watson,ENG,MF,20-032,2006,6,62,10,1.9,0.7,0,,0,6,10,5,1.33,2,2,0,0.0,-0.28
+ENG-Premier League,2526,Brighton,Yankuba Minteh,GAM,MF,21-292,2004,32,2257,71,69.7,25.1,25,83,11,7,27,2,1.34,39,32,7,0.28,0.0
+ENG-Premier League,2526,Brighton,Yasin Ayari,SWE,MF,22-216,2003,28,1920,69,59.3,21.3,20,86,15,8,24,2,1.61,32,23,9,0.42,0.35
+ENG-Premier League,2526,Burnley,Aaron Ramsey,ENG,MF,23-109,2003,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Burnley,Armando Broja,ALB,FW,24-242,2001,24,860,36,27.3,9.6,8,79,2,16,14,4,0.25,11,27,-16,-1.67,-0.89
+ENG-Premier League,2526,Burnley,Ashley Barnes,ENG,"FW,MF",36-192,1989,6,40,7,1.3,0.4,0,,0,6,7,10,0.71,2,4,-2,-4.5,-3.52
+ENG-Premier League,2526,Burnley,Axel Tuanzebe,COD,DF,28-177,1997,11,931,85,29.6,10.3,11,85,9,0,,0,0.73,13,22,-9,-0.87,0.23
+ENG-Premier League,2526,Burnley,Bashir Humphreys,ENG,"DF,MF",23-056,2003,18,1479,82,47.0,16.4,16,88,12,2,40,5,0.5,14,32,-18,-1.1,-0.13
+ENG-Premier League,2526,Burnley,Enock Agyei,BEL,FW,21-117,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Burnley,Florentino Luís,POR,MF,26-264,1999,28,1852,66,58.8,20.6,22,79,8,6,20,4,0.5,17,41,-24,-1.17,-0.33
+ENG-Premier League,2526,Burnley,George Brierley,ENG,MF,18-171,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Burnley,Hannibal Mejbri,TUN,MF,23-109,2003,24,1027,43,32.6,11.4,12,71,3,12,15,2,0.75,13,23,-10,-0.88,0.23
+ENG-Premier League,2526,Burnley,Hjalmar Ekdal,SWE,DF,27-201,1998,19,1539,81,48.9,17.1,17,89,15,2,9,13,0.53,13,34,-21,-1.23,-0.39
+ENG-Premier League,2526,Burnley,Jacob Bruun Larsen,DEN,"MF,FW",27-233,1998,25,1011,40,32.1,11.2,10,67,0,15,23,4,0.6,12,29,-17,-1.51,-0.71
+ENG-Premier League,2526,Burnley,Jaidon Anthony,ENG,MF,26-160,1999,34,2462,72,78.2,27.4,29,82,12,5,17,1,0.59,27,55,-28,-1.02,0.02
+ENG-Premier League,2526,Burnley,James Ward-Prowse,ENG,MF,31-190,1994,10,651,65,20.7,7.2,7,82,4,3,25,1,0.5,6,16,-10,-1.38,-0.45
+ENG-Premier League,2526,Burnley,Jaydon Amauri Banel,NED,"FW,MF",21-203,2004,1,10,10,0.3,0.1,0,,0,1,10,1,0.0,0,0,0,0.0,1.03
+ENG-Premier League,2526,Burnley,Joe Worrall,ENG,DF,29-120,1997,11,500,45,15.9,5.6,5,83,4,6,14,12,0.82,10,11,-1,-0.18,1.01
+ENG-Premier League,2526,Burnley,Josh Cullen,IRL,MF,30-033,1996,18,1514,84,48.1,16.8,18,84,12,0,,0,0.67,18,29,-11,-0.65,0.72
+ENG-Premier League,2526,Burnley,Josh Laurent,ENG,"DF,MF",31-004,1995,31,1732,56,55.0,19.2,18,81,9,13,21,3,0.65,17,40,-23,-1.2,-0.37
+ENG-Premier League,2526,Burnley,Kian McMahon-Brown,IRL,MF,17-280,2008,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Burnley,Kyle Walker,ENG,"DF,MF",35-347,1990,33,2826,86,89.7,31.4,32,88,29,1,9,1,0.61,28,62,-34,-1.08,-0.53
+ENG-Premier League,2526,Burnley,Lesley Ugochukwu,FRA,MF,22-045,2004,32,2114,66,67.1,23.5,24,78,5,8,29,2,0.59,25,46,-21,-0.89,0.41
+ENG-Premier League,2526,Burnley,Loum Tchaouna,FRA,"MF,FW",22-244,2003,26,1027,40,32.6,11.4,11,69,1,15,18,9,0.38,10,20,-10,-0.88,0.23
+ENG-Premier League,2526,Burnley,Lucas,BRA,"MF,DF",25-047,2001,17,1139,67,36.2,12.7,12,86,11,5,21,13,0.41,13,25,-12,-0.95,0.13
+ENG-Premier League,2526,Burnley,Lyle Foster,RSA,"FW,MF",25-249,2000,25,1349,54,42.8,15.0,15,75,3,10,22,2,0.56,11,30,-19,-1.27,-0.42
+ENG-Premier League,2526,Burnley,Marcus Edwards,ENG,"MF,FW",27-158,1998,22,1051,48,33.4,11.7,11,79,2,11,16,11,0.45,14,18,-4,-0.34,1.03
+ENG-Premier League,2526,Burnley,Martin Dúbravka,SVK,GK,37-115,1989,35,3150,90,100.0,35.0,35,90,35,0,,0,0.57,35,71,-36,-1.03,
+ENG-Premier League,2526,Burnley,Max Weiß,GER,GK,21-329,2004,0,,,,,0,,0,0,,35,,,,,,
+ENG-Premier League,2526,Burnley,Maxime Estève,FRA,DF,23-349,2002,32,2761,86,87.7,30.7,32,86,27,0,,0,0.56,32,67,-35,-1.14,-0.91
+ENG-Premier League,2526,Burnley,Mike Trésor,BEL,"FW,MF",26-347,1999,6,43,7,1.4,0.5,0,,0,6,7,2,0.33,2,2,0,0.0,1.04
+ENG-Premier League,2526,Burnley,Oliver Pimlott,ENG,MF,19-033,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Burnley,Oliver Sonne,PER,DF,25-181,2000,7,169,24,5.4,1.9,1,73,0,6,16,3,0.71,3,4,-1,-0.53,0.52
+ENG-Premier League,2526,Burnley,Quilindschy Hartman,NED,DF,24-177,2001,21,1825,87,57.9,20.3,21,87,16,0,,7,0.52,18,40,-22,-1.08,-0.13
+ENG-Premier League,2526,Burnley,Zeki Amdouni,SUI,"FW,MF",25-157,2000,1,15,15,0.5,0.2,0,,0,1,15,0,0.0,0,0,0,0.0,1.03
+ENG-Premier League,2526,Burnley,Zian Flemming,NED,FW,27-282,1998,26,1517,58,48.2,16.9,18,79,5,8,13,3,0.65,20,31,-11,-0.65,0.73
+ENG-Premier League,2526,Chelsea,Alejandro Garnacho,ARG,MF,21-313,2004,23,1266,55,39.1,14.1,14,68,4,9,35,8,1.39,20,20,0,0.0,-0.27
+ENG-Premier League,2526,Chelsea,Andrey Santos,BRA,MF,22-007,2004,26,1170,45,36.1,13.0,12,70,3,14,24,9,1.42,19,17,2,0.15,-0.02
+ENG-Premier League,2526,Chelsea,Benoît Badiashile,FRA,DF,25-045,2001,8,471,59,14.5,5.2,6,69,3,2,29,11,1.63,7,10,-3,-0.57,-0.87
+ENG-Premier League,2526,Chelsea,Cole Palmer,ENG,MF,24-004,2002,24,1777,74,54.8,19.7,22,78,11,2,33,1,1.0,29,30,-1,-0.05,-0.48
+ENG-Premier League,2526,Chelsea,Dario Essugo,POR,MF,21-057,2005,2,28,14,0.9,0.3,0,,0,2,14,6,0.0,0,1,-1,-3.21,-3.41
+ENG-Premier League,2526,Chelsea,Enzo Fernández,ARG,MF,25-113,2001,34,2935,86,90.6,32.6,33,88,26,1,37,0,1.35,50,43,7,0.21,0.51
+ENG-Premier League,2526,Chelsea,Estêvão Willian,BRA,MF,19-016,2007,22,848,39,26.2,9.4,12,54,0,10,20,3,1.36,19,11,8,0.85,0.92
+ENG-Premier League,2526,Chelsea,Facundo Buonanotte,ARG,MF,21-138,2004,1,45,45,1.4,0.5,1,45,0,0,,4,1.0,0,1,-1,-2.0,-2.2
+ENG-Premier League,2526,Chelsea,Filip Jørgensen,DEN,GK,24-024,2002,5,379,76,11.7,4.2,3,90,3,2,55,21,1.0,8,5,3,0.71,0.62
+ENG-Premier League,2526,Chelsea,Gaga Slonina,USA,GK,21-360,2004,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Chelsea,Jamie Gittens,ENG,MF,21-275,2004,16,495,31,15.3,5.5,5,57,1,11,19,6,2.06,7,7,0,0.0,-0.2
+ENG-Premier League,2526,Chelsea,Jesse Derry,ENG,MF,18-314,2007,1,44,44,1.4,0.5,1,44,0,0,,1,0.0,0,2,-2,-4.09,-4.32
+ENG-Premier League,2526,Chelsea,Jorrel Hato,NED,DF,20-064,2006,20,1007,50,31.1,11.2,10,78,6,10,23,13,1.3,11,24,-13,-1.16,-1.93
+ENG-Premier League,2526,Chelsea,Joshua Acheampong,ENG,DF,20-005,2006,15,587,39,18.1,6.5,7,71,1,8,11,18,1.13,8,12,-4,-0.61,-0.95
+ENG-Premier League,2526,Chelsea,João Pedro,BRA,"FW,MF",24-226,2001,34,2571,76,79.4,28.6,30,82,13,4,31,0,1.44,47,34,13,0.46,1.4
+ENG-Premier League,2526,Chelsea,Landon Emenalo,ENG,DF,18-112,2008,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Chelsea,Levi Colwill,ENG,DF,23-073,2003,2,135,68,4.2,1.5,1,90,1,1,45,0,0.5,2,2,0,0.0,-0.17
+ENG-Premier League,2526,Chelsea,Liam Delap,ENG,FW,23-091,2003,26,1013,39,31.3,11.3,11,66,3,15,19,1,1.31,17,17,0,0.0,-0.24
+ENG-Premier League,2526,Chelsea,Malo Gusto,FRA,DF,22-356,2003,33,2177,66,67.2,24.2,25,79,10,8,24,1,1.36,41,33,8,0.33,0.5
+ENG-Premier League,2526,Chelsea,Mamadou Sarr,SEN,DF,20-254,2005,2,92,46,2.8,1.0,1,89,0,1,3,7,0.5,1,3,-2,-1.96,-2.19
+ENG-Premier League,2526,Chelsea,Marc Cucurella,ESP,DF,27-292,1998,32,2527,79,78.0,28.1,29,84,24,3,34,0,1.44,43,34,9,0.32,0.7
+ENG-Premier League,2526,Chelsea,Marc Guiu,ESP,FW,20-126,2006,8,257,32,7.9,2.9,1,75,0,7,26,17,1.63,6,2,4,1.4,1.34
+ENG-Premier League,2526,Chelsea,Mathis Eboue,ENG,FW,17-072,2009,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Chelsea,Max Merrick,ENG,GK,20-181,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Chelsea,Moisés Caicedo,ECU,MF,24-189,2001,31,2621,85,80.9,29.1,30,86,25,1,45,1,1.32,48,43,5,0.17,0.03
+ENG-Premier League,2526,Chelsea,Pedro Neto,POR,MF,26-062,2000,32,2479,77,76.5,27.5,28,82,16,4,46,0,1.41,42,30,12,0.44,1.15
+ENG-Premier League,2526,Chelsea,Reece James,ENG,"DF,MF",26-153,1999,28,1924,69,59.4,21.4,20,86,15,8,25,2,1.61,32,20,12,0.56,0.97
+ENG-Premier League,2526,Chelsea,Robert Sánchez,ESP,GK,28-173,1997,33,2859,87,88.2,31.8,33,87,31,0,,1,1.33,47,44,3,0.09,-0.61
+ENG-Premier League,2526,Chelsea,Roméo Lavia,BEL,MF,22-124,2004,12,382,32,11.8,4.2,4,58,0,8,19,3,1.0,1,10,-9,-2.12,-2.59
+ENG-Premier League,2526,Chelsea,Ryan Kavuma McQueen,ENG,FW,17-129,2009,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Chelsea,Teddy Sharman,ENG,GK,23-111,2003,0,,,,,0,,0,0,,9,,,,,,
+ENG-Premier League,2526,Chelsea,Tosin Adarabioyo,ENG,DF,28-228,1997,16,795,50,24.5,8.8,8,80,6,8,19,12,1.44,16,14,2,0.23,0.08
+ENG-Premier League,2526,Chelsea,Trevoh Chalobah,ENG,DF,26-309,1999,32,2740,86,84.6,30.4,31,88,29,1,10,1,1.41,52,37,15,0.49,2.11
+ENG-Premier League,2526,Chelsea,Tyrique George,ENG,FW,20-095,2006,4,145,36,4.5,1.6,0,,0,4,36,4,1.0,5,2,3,1.86,1.77
+ENG-Premier League,2526,Chelsea,Wesley Fofana,FRA,DF,25-144,2000,23,1581,69,48.8,17.6,18,81,10,5,26,6,1.52,24,21,3,0.17,0.01
+ENG-Premier League,2526,Crystal Palace,Adam Wharton,ENG,MF,22-093,2004,30,2325,78,76.0,25.8,27,82,13,3,34,0,1.23,29,37,-8,-0.31,-0.55
+ENG-Premier League,2526,Crystal Palace,Ben Casey,ENG,FW,18-161,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Crystal Palace,Borna Sosa,CRO,"DF,MF",28-109,1998,7,101,14,3.3,1.1,0,,0,7,14,23,0.71,3,2,1,0.89,1.1
+ENG-Premier League,2526,Crystal Palace,Brennan Johnson,WAL,"MF,FW",24-352,2001,15,914,61,29.9,10.2,11,76,4,4,19,0,1.07,4,14,-10,-0.98,-1.15
+ENG-Premier League,2526,Crystal Palace,Chadi Riad,MAR,DF,22-327,2003,7,389,56,12.7,4.3,4,74,1,3,31,6,1.0,5,5,0,0.0,0.2
+ENG-Premier League,2526,Crystal Palace,Chris Richards,USA,DF,26-043,2000,30,2617,87,85.5,29.1,29,90,28,1,15,1,1.37,35,36,-1,-0.03,0.98
+ENG-Premier League,2526,Crystal Palace,Christantus Uche,NGA,FW,22-356,2003,14,173,12,5.7,1.9,0,,0,14,12,11,0.64,3,4,-1,-0.52,-0.36
+ENG-Premier League,2526,Crystal Palace,Daichi Kamada,JPN,MF,29-278,1996,24,1661,69,54.3,18.5,19,81,6,5,23,0,1.58,28,22,6,0.33,1.1
+ENG-Premier League,2526,Crystal Palace,Daniel Muñoz,COL,MF,29-349,1996,25,2093,84,68.4,23.3,25,84,20,0,,0,1.48,27,26,1,0.04,0.69
+ENG-Premier League,2526,Crystal Palace,Danny Imray,ENG,"DF,MF",22-287,2003,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Crystal Palace,Dean Benamar,ENG,DF,17-344,2008,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Crystal Palace,Dean Henderson,ENG,GK,29-059,1997,33,2970,90,97.1,33.0,33,90,33,0,,0,1.27,36,42,-6,-0.18,-0.18
+ENG-Premier League,2526,Crystal Palace,Eberechi Eze,ENG,MF,27-315,1998,1,83,83,2.7,0.9,1,83,0,0,,0,1.0,0,0,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Eddie Nketiah,ENG,MF,26-345,1999,12,424,35,13.9,4.7,2,70,0,10,28,0,1.33,6,12,-6,-1.27,-1.27
+ENG-Premier League,2526,Crystal Palace,Evann Guessand,CIV,MF,24-313,2001,6,300,50,9.8,3.3,3,71,1,3,29,0,1.67,7,5,2,0.6,0.86
+ENG-Premier League,2526,Crystal Palace,George King,ENG,DF,19-051,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Crystal Palace,Ismaila Sarr,SEN,MF,28-074,1998,24,1919,80,62.7,21.3,21,86,17,3,35,0,1.29,27,23,4,0.19,0.98
+ENG-Premier League,2526,Crystal Palace,Jaydee Canvot,FRA,DF,19-285,2006,17,1066,63,34.8,11.8,11,87,9,6,19,13,1.53,9,16,-7,-0.59,-0.64
+ENG-Premier League,2526,Crystal Palace,Jean-Philippe Mateta,FRA,FW,28-316,1997,28,2089,75,68.3,23.2,24,82,12,4,29,0,1.18,21,26,-5,-0.22,-0.12
+ENG-Premier League,2526,Crystal Palace,Jefferson Lerma,COL,"MF,DF",31-197,1994,27,1525,56,49.8,16.9,16,83,13,11,19,4,1.3,18,19,-1,-0.06,0.23
+ENG-Premier League,2526,Crystal Palace,Jesurun Rak Sakyi,ENG,"FW,MF",23-217,2002,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Crystal Palace,Joél Drakes-Thomas,ENG,MF,16-335,2009,2,9,5,0.3,0.1,0,,0,2,5,4,0.0,1,1,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Justin Devenny,NIR,"MF,FW",22-211,2003,20,706,35,23.1,7.8,6,83,2,14,15,12,1.35,6,13,-7,-0.89,-0.93
+ENG-Premier League,2526,Crystal Palace,Jørgen Strand Larsen,NOR,FW,26-093,2000,10,672,67,22.0,7.5,9,72,3,1,21,0,1.4,9,9,0,0.0,0.23
+ENG-Premier League,2526,Crystal Palace,Kaden Rodney,ENG,"DF,MF",21-215,2004,1,4,4,0.1,0.0,0,,0,1,4,10,0.0,0,0,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Marc Guéhi,ENG,DF,25-301,2000,20,1800,90,58.8,20.0,20,90,20,0,,0,1.35,22,23,-1,-0.05,0.31
+ENG-Premier League,2526,Crystal Palace,Maxence Lacroix,FRA,DF,26-034,2000,32,2845,89,93.0,31.6,32,89,31,0,,0,1.16,32,39,-7,-0.22,-0.64
+ENG-Premier League,2526,Crystal Palace,Nathaniel Clyne,ENG,MF,35-035,1991,8,495,62,16.2,5.5,6,69,0,2,41,22,1.25,5,9,-4,-0.73,-0.66
+ENG-Premier League,2526,Crystal Palace,Odsonne Édouard,FRA,FW,28-114,1998,1,3,3,0.1,0.0,0,,0,1,3,1,1.0,0,0,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Remi Matthews,ENG,GK,32-089,1994,0,,,,,0,,0,0,,10,,,,,,
+ENG-Premier League,2526,Crystal Palace,Rio Cardines,TRI,MF,19-313,2006,0,,,,,0,,0,0,,10,,,,,,
+ENG-Premier League,2526,Crystal Palace,Romain Esse,ENG,MF,20-362,2005,4,44,11,1.4,0.5,0,,0,4,11,11,0.5,0,0,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Tyrick Mitchell,ENG,MF,26-251,1999,34,2936,86,95.9,32.6,33,88,28,1,45,0,1.26,33,39,-6,-0.18,-0.18
+ENG-Premier League,2526,Crystal Palace,Walter Benítez,ARG,GK,33-111,1993,1,90,90,2.9,1.0,1,90,1,0,,31,1.0,0,0,0,0.0,0.18
+ENG-Premier League,2526,Crystal Palace,Will Hughes,ENG,MF,31-023,1995,29,1422,49,46.5,15.8,17,73,7,12,16,4,1.34,10,14,-4,-0.25,-0.14
+ENG-Premier League,2526,Crystal Palace,Yeremi Pino,ESP,"MF,FW",23-202,2002,31,1931,62,63.1,21.5,24,75,4,7,20,1,1.23,18,24,-6,-0.28,-0.28
+ENG-Premier League,2526,Crystal Palace,Zachariah Marsh,ENG,FW,20-216,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Everton,Adam Aznou,MAR,DF,19-342,2006,0,,,,,0,,0,0,,21,,,,,,
+ENG-Premier League,2526,Everton,Beto,GNB,FW,28-099,1998,34,1420,42,45.1,15.8,15,71,1,19,18,0,1.41,22,17,5,0.32,0.58
+ENG-Premier League,2526,Everton,Braiden Graham,NIR,FW,18-184,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Everton,Callum Bates,ENG,MF,20-224,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Everton,Carlos Alcaraz,ARG,MF,23-161,2002,18,681,38,21.6,7.6,6,75,0,12,20,7,1.22,8,10,-2,-0.26,-0.34
+ENG-Premier League,2526,Everton,Dwight McNeil,ENG,MF,26-169,1999,21,1165,55,37.0,12.9,14,76,3,7,14,12,1.52,14,8,6,0.46,0.74
+ENG-Premier League,2526,Everton,Elijah Campbell,ENG,DF,21-281,2004,0,,,,,0,,0,0,,11,,,,,,
+ENG-Premier League,2526,Everton,Harrison Armstrong,ENG,MF,19-111,2007,12,500,42,15.9,5.6,6,73,1,6,10,5,1.33,4,11,-7,-1.26,-1.5
+ENG-Premier League,2526,Everton,Harry Tyrer,ENG,GK,24-155,2001,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Everton,Idrissa Gana Gueye,SEN,MF,36-226,1989,25,2093,84,66.4,23.3,25,84,16,0,,0,1.32,26,26,0,0.0,0.0
+ENG-Premier League,2526,Everton,Iliman Ndiaye,SEN,MF,26-065,2000,29,2508,86,79.6,27.9,29,86,18,0,,0,1.38,37,38,-1,-0.04,-0.18
+ENG-Premier League,2526,Everton,Jack Grealish,ENG,MF,30-242,1995,20,1627,81,51.7,18.1,18,88,11,2,20,0,1.55,23,23,0,0.0,0.0
+ENG-Premier League,2526,Everton,Jake O'Brien,IRL,DF,24-360,2001,34,2882,85,91.5,32.0,32,87,28,2,42,0,1.41,41,41,0,0.0,0.0
+ENG-Premier League,2526,Everton,James Garner,ENG,"MF,DF",25-058,2001,35,3143,90,99.8,34.9,35,90,34,0,,0,1.37,44,44,0,0.0,0.0
+ENG-Premier League,2526,Everton,James Tarkowski,ENG,DF,33-172,1992,34,3060,90,97.1,34.0,34,90,34,0,,0,1.41,44,42,2,0.06,2.06
+ENG-Premier League,2526,Everton,Jarrad Branthwaite,ENG,DF,23-317,2002,10,680,68,21.6,7.6,7,88,4,3,21,0,1.5,10,9,1,0.13,0.17
+ENG-Premier League,2526,Everton,Jordan Pickford,ENG,GK,32-064,1994,35,3150,90,100.0,35.0,35,90,35,0,,0,1.37,44,44,0,0.0,
+ENG-Premier League,2526,Everton,Kiernan Dewsbury-Hall,ENG,MF,27-246,1998,28,2364,84,75.0,26.3,27,86,17,1,45,0,1.32,35,33,2,0.08,0.31
+ENG-Premier League,2526,Everton,Mark Travers,IRL,GK,26-357,1999,0,,,,,0,,0,0,,34,,,,,,
+ENG-Premier League,2526,Everton,Merlin Röhl,GER,MF,23-309,2002,13,455,35,14.4,5.1,3,90,2,10,19,11,1.23,9,8,1,0.2,0.23
+ENG-Premier League,2526,Everton,Michael Keane,ENG,DF,33-119,1993,30,2321,77,73.7,25.8,26,89,24,4,4,1,1.23,28,36,-8,-0.31,-1.18
+ENG-Premier League,2526,Everton,Nathan Patterson,SCO,DF,24-206,2001,7,241,34,7.7,2.7,3,77,1,4,3,19,1.57,3,2,1,0.37,0.4
+ENG-Premier League,2526,Everton,Reece Welch,ENG,DF,22-233,2003,0,,,,,0,,0,0,,8,,,,,,
+ENG-Premier League,2526,Everton,Séamus Coleman,IRL,DF,37-211,1988,3,11,4,0.3,0.1,1,9,0,2,1,18,3.0,0,0,0,0.0,0.0
+ENG-Premier League,2526,Everton,Thierno Barry,FRA,FW,23-201,2002,35,1792,51,56.9,19.9,20,75,3,15,19,0,1.37,24,30,-6,-0.3,-0.7
+ENG-Premier League,2526,Everton,Tim Iroegbunam,ENG,MF,22-314,2003,26,1242,48,39.4,13.8,14,78,5,12,12,6,1.42,16,14,2,0.14,0.24
+ENG-Premier League,2526,Everton,Tom King,WAL,GK,31-062,1995,0,,,,,0,,0,0,,13,,,,,,
+ENG-Premier League,2526,Everton,Tyler Dibling,ENG,MF,20-059,2006,14,358,26,11.4,4.0,4,67,1,10,9,19,1.14,4,2,2,0.5,0.57
+ENG-Premier League,2526,Everton,Tyler Onyango,ENG,MF,23-067,2003,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Everton,Tyrique George,ENG,MF,20-095,2006,8,160,20,5.1,1.8,1,61,0,7,14,2,0.88,5,5,0,0.0,0.0
+ENG-Premier League,2526,Everton,Vitaliy Mykolenko,UKR,DF,26-346,1999,30,2688,90,85.3,29.9,30,90,27,0,,1,1.43,41,41,0,0.0,0.0
+ENG-Premier League,2526,Everton,Youssef Chermiti,POR,FW,21-351,2004,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Fulham,Adama Traoré,ESP,MF,30-105,1996,15,274,18,8.5,3.0,1,75,0,14,14,6,1.2,4,7,-3,-0.99,-0.89
+ENG-Premier League,2526,Fulham,Alex Iwobi,NGA,MF,30-007,1996,27,2263,84,69.8,25.1,27,84,11,0,,0,1.26,33,39,-6,-0.24,-0.24
+ENG-Premier League,2526,Fulham,Alfie McNally,ENG,GK,21-139,2004,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Fulham,Andreas Pereira,BRA,MF,30-129,1996,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Fulham,Antonee Robinson,USA,"DF,MF",28-275,1997,20,1312,66,40.5,14.6,15,82,10,5,17,5,1.3,10,18,-8,-0.55,-0.64
+ENG-Premier League,2526,Fulham,Benjamin Lecomte,FRA,GK,35-014,1991,0,,,,,0,,0,0,,36,,,,,,
+ENG-Premier League,2526,Fulham,Bernd Leno,GER,GK,34-067,1992,36,3240,90,100.0,36.0,36,90,36,0,,0,1.33,44,50,-6,-0.17,
+ENG-Premier League,2526,Fulham,Calvin Bassey,NGA,DF,26-130,1999,28,2354,84,72.7,26.2,26,90,26,2,7,2,1.21,33,39,-6,-0.23,-0.23
+ENG-Premier League,2526,Fulham,Emile Smith Rowe,ENG,MF,25-286,2000,35,1774,51,54.8,19.7,20,73,1,15,21,0,1.34,25,27,-2,-0.1,0.14
+ENG-Premier League,2526,Fulham,Harrison Reed,ENG,MF,31-103,1995,7,94,13,2.9,1.0,1,63,0,6,5,21,1.57,2,4,-2,-1.91,-1.8
+ENG-Premier League,2526,Fulham,Harry Wilson,WAL,MF,29-049,1997,34,2642,78,81.5,29.4,32,81,8,2,30,0,1.41,39,38,1,0.03,1.09
+ENG-Premier League,2526,Fulham,Issa Diop,MAR,DF,29-121,1997,11,641,58,19.8,7.1,6,89,5,5,21,12,1.18,8,12,-4,-0.56,-0.49
+ENG-Premier League,2526,Fulham,Joachim Andersen,DEN,DF,29-344,1996,33,2875,87,88.7,31.9,33,87,31,0,,1,1.36,41,44,-3,-0.09,0.65
+ENG-Premier League,2526,Fulham,Jonah Kusi-Asare,SWE,FW,18-310,2007,7,55,8,1.7,0.6,0,,0,7,8,11,0.57,2,2,0,0.0,0.17
+ENG-Premier League,2526,Fulham,Jorge Cuenca,ESP,DF,26-174,1999,14,933,67,28.8,10.4,11,84,7,3,3,15,1.71,9,11,-2,-0.19,-0.04
+ENG-Premier League,2526,Fulham,Joshua King,ENG,MF,19-127,2007,30,1265,42,39.0,14.1,15,65,0,15,19,3,1.33,13,18,-5,-0.36,-0.31
+ENG-Premier League,2526,Fulham,Kenny Tete,NED,DF,30-213,1995,22,1791,81,55.3,19.9,21,85,15,1,8,4,1.55,24,24,0,0.0,0.37
+ENG-Premier League,2526,Fulham,Kevin,BRA,MF,23-126,2003,24,937,39,28.9,10.4,8,69,0,16,24,1,1.33,12,14,-2,-0.19,-0.04
+ENG-Premier League,2526,Fulham,Oscar Bobb,NOR,MF,22-302,2003,12,422,35,13.0,4.7,4,59,0,8,23,0,1.17,5,6,-1,-0.21,-0.05
+ENG-Premier League,2526,Fulham,Raúl Jiménez,MEX,FW,35-005,1991,34,2146,63,66.2,23.8,27,75,10,7,16,0,1.41,33,29,4,0.17,0.99
+ENG-Premier League,2526,Fulham,Rodrigo Muniz,BRA,FW,25-006,2001,19,863,45,26.6,9.6,8,76,1,11,23,0,1.32,8,11,-3,-0.31,-0.2
+ENG-Premier League,2526,Fulham,Ryan Sessegnon,ENG,"DF,MF",25-357,2000,27,1823,68,56.3,20.3,20,85,14,7,19,0,1.33,32,29,3,0.15,0.72
+ENG-Premier League,2526,Fulham,Samuel Amissah,ENG,DF,19-064,2007,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Fulham,Samuel Chukwueze,NGA,MF,26-353,1999,22,1067,49,32.9,11.9,10,75,2,12,27,1,1.18,18,21,-3,-0.25,-0.13
+ENG-Premier League,2526,Fulham,Sander Berge,NOR,MF,28-085,1998,33,2770,84,85.5,30.8,32,86,24,1,17,2,1.42,40,44,-4,-0.13,0.25
+ENG-Premier League,2526,Fulham,Saša Lukić,SRB,MF,29-270,1996,25,1644,66,50.7,18.3,19,79,11,6,24,3,1.2,15,21,-6,-0.33,-0.33
+ENG-Premier League,2526,Fulham,Seth Ridgeon,ENG,MF,17-240,2008,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Fulham,Timothy Castagne,BEL,"DF,MF",30-156,1995,28,1665,59,51.4,18.5,18,86,14,10,12,8,1.14,22,31,-9,-0.49,-0.66
+ENG-Premier League,2526,Fulham,Tom Cairney,SCO,MF,35-110,1991,23,744,32,23.0,8.3,6,71,0,17,19,11,1.39,12,10,2,0.24,0.53
+ENG-Premier League,2526,Leeds United,Anton Stach,GER,MF,27-176,1998,27,2207,82,70.1,24.5,26,84,18,1,31,1,0.96,30,35,-5,-0.2,-0.2
+ENG-Premier League,2526,Leeds United,Ao Tanaka,JPN,MF,27-242,1998,25,1090,44,34.6,12.1,11,75,0,14,19,9,1.44,21,19,2,0.17,0.47
+ENG-Premier League,2526,Leeds United,Brenden Aaronson,USA,"MF,FW",25-200,2000,34,2239,66,71.1,24.9,27,78,2,7,21,1,1.18,35,28,7,0.28,1.47
+ENG-Premier League,2526,Leeds United,Daniel James,WAL,FW,28-181,1997,16,417,26,13.2,4.6,4,62,0,12,14,4,0.94,0,13,-13,-2.81,-3.07
+ENG-Premier League,2526,Leeds United,Dominic Calvert-Lewin,ENG,FW,29-055,1997,32,2473,77,78.5,27.5,27,87,15,5,25,0,1.22,40,32,8,0.29,2.02
+ENG-Premier League,2526,Leeds United,Ethan Ampadu,WAL,MF,25-238,2000,32,2849,89,90.4,31.7,32,89,28,0,,0,1.28,43,45,-2,-0.06,0.83
+ENG-Premier League,2526,Leeds United,Facundo Buonanotte,ARG,MF,21-138,2004,2,26,13,0.8,0.3,0,,0,2,13,5,0.5,0,1,-1,-3.46,-3.35
+ENG-Premier League,2526,Leeds United,Gabriel Gudmundsson,SWE,"DF,MF",27-011,1999,32,2631,82,83.5,29.2,31,84,21,1,22,0,1.19,40,45,-5,-0.17,-0.17
+ENG-Premier League,2526,Leeds United,Harry Gray,ENG,FW,17-214,2008,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Leeds United,Ilia Gruev,BUL,MF,26-004,2000,23,1323,58,42.0,14.7,15,79,6,8,17,10,1.52,17,22,-5,-0.34,-0.34
+ENG-Premier League,2526,Leeds United,Illan Meslier,FRA,GK,26-069,2000,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Leeds United,Jack Harrison,ENG,FW,29-171,1996,11,269,24,8.5,3.0,1,65,0,10,20,9,1.09,1,5,-4,-1.34,-1.31
+ENG-Premier League,2526,Leeds United,Jaka Bijol,SVN,DF,27-094,1999,22,1641,75,52.1,18.2,18,86,14,4,25,9,1.27,27,24,3,0.16,0.64
+ENG-Premier League,2526,Leeds United,James Justin,ENG,"DF,MF",28-076,1998,26,1631,63,51.8,18.1,18,85,14,8,12,7,1.42,25,22,3,0.17,0.64
+ENG-Premier League,2526,Leeds United,Jayden Bogle,ENG,"MF,DF",25-287,2000,33,2716,82,86.2,30.2,31,86,18,2,27,0,1.27,38,43,-5,-0.17,-0.17
+ENG-Premier League,2526,Leeds United,Joe Rodon,WAL,DF,28-200,1997,32,2681,84,85.1,29.8,30,88,27,2,23,0,1.19,40,48,-8,-0.27,-0.84
+ENG-Premier League,2526,Leeds United,Joël Piroe,SUR,FW,26-281,1999,14,228,16,7.2,2.5,2,67,0,12,8,20,0.86,3,7,-4,-1.58,-1.55
+ENG-Premier League,2526,Leeds United,Karl Darlow,WAL,GK,35-214,1990,19,1710,90,54.3,19.0,19,90,19,0,,15,1.32,24,23,1,0.05,0.43
+ENG-Premier League,2526,Leeds United,Largie Ramazani,BEL,"FW,MF",25-072,2001,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Leeds United,Lucas Perri,BRA,GK,28-151,1997,16,1440,90,45.7,16.0,16,90,16,0,,15,1.13,23,29,-6,-0.37,-0.43
+ENG-Premier League,2526,Leeds United,Lukas Nmecha,GER,FW,27-147,1998,28,934,33,29.7,10.4,9,69,0,19,16,3,1.11,12,20,-8,-0.77,-0.89
+ENG-Premier League,2526,Leeds United,Noah Okafor,SUI,"FW,MF",25-351,2000,28,1561,56,49.6,17.3,19,72,1,9,22,1,1.32,29,26,3,0.17,0.63
+ENG-Premier League,2526,Leeds United,Pascal Struijk,NED,DF,26-272,1999,32,2791,87,88.6,31.0,31,90,30,1,9,2,1.22,42,44,-2,-0.06,0.69
+ENG-Premier League,2526,Leeds United,Sam Byram,ENG,"DF,MF",32-236,1993,1,8,8,0.3,0.1,0,,0,1,8,14,0.0,0,1,-1,-11.25,-11.14
+ENG-Premier League,2526,Leeds United,Samuel Chambers,ENG,MF,18-265,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Leeds United,Sean Longstaff,ENG,MF,28-192,1997,21,979,47,31.1,10.9,10,84,7,11,12,6,1.29,11,20,-9,-0.83,-0.99
+ENG-Premier League,2526,Leeds United,Sebastiaan Bornauw,BEL,DF,27-049,1999,9,304,34,9.7,3.4,4,75,0,5,1,18,1.56,3,4,-1,-0.3,-0.17
+ENG-Premier League,2526,Leeds United,Wilfried Gnonto,ITA,FW,22-186,2003,20,456,23,14.5,5.1,4,59,0,16,14,8,1.2,9,12,-3,-0.59,-0.53
+ENG-Premier League,2526,Liverpool,Alexander Isak,SWE,FW,26-231,1999,14,699,50,21.6,7.8,8,74,0,6,17,1,1.71,7,9,-2,-0.26,-0.75
+ENG-Premier League,2526,Liverpool,Alexis Mac Allister,ARG,MF,27-137,1998,35,2478,71,76.5,27.5,29,81,18,6,20,0,1.6,42,36,6,0.22,-0.49
+ENG-Premier League,2526,Liverpool,Alisson,BRA,GK,33-220,1992,25,2250,90,69.4,25.0,25,90,25,0,,0,1.84,43,30,13,0.52,0.61
+ENG-Premier League,2526,Liverpool,Amara Nallo,ENG,DF,19-173,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Liverpool,Andrew Robertson,SCO,DF,32-060,1994,23,1094,48,33.8,12.2,10,80,4,13,23,13,1.61,21,15,6,0.49,0.24
+ENG-Premier League,2526,Liverpool,Calvin Ramsay,SCO,DF,22-283,2003,0,,,,,0,,0,0,,17,,,,,,
+ENG-Premier League,2526,Liverpool,Cody Gakpo,NED,"MF,FW",27-003,1999,34,2574,76,79.4,28.6,30,82,15,4,28,0,1.56,46,35,11,0.38,0.25
+ENG-Premier League,2526,Liverpool,Conor Bradley,NIR,DF,22-305,2003,15,929,62,28.7,10.3,12,70,3,3,29,1,1.47,11,13,-2,-0.19,-0.74
+ENG-Premier League,2526,Liverpool,Curtis Jones,ENG,"MF,DF",25-100,2001,32,1757,55,54.2,19.5,16,82,7,16,28,2,1.53,35,33,2,0.1,-0.5
+ENG-Premier League,2526,Liverpool,Dominik Szoboszlai,HUN,"MF,DF",25-197,2000,34,3051,90,94.2,33.9,34,90,32,0,,0,1.56,57,46,11,0.32,-0.15
+ENG-Premier League,2526,Liverpool,El Hadji Mor Talla Ndiaye,SEN,DF,18-124,2008,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Liverpool,Federico Chiesa,ITA,MF,28-197,1997,25,314,13,9.7,3.5,1,60,0,24,11,9,1.44,14,7,7,2.01,1.85
+ENG-Premier League,2526,Liverpool,Florian Wirtz,GER,MF,23-007,2003,31,2335,75,72.1,25.9,27,82,9,4,30,0,1.68,37,30,7,0.27,-0.23
+ENG-Premier League,2526,Liverpool,Freddie Woodman,ENG,GK,29-067,1997,3,213,71,6.6,2.4,2,90,2,1,33,15,2.0,6,4,2,0.85,0.55
+ENG-Premier League,2526,Liverpool,Giorgi Mamardashvili,GEO,GK,25-223,2000,9,777,86,24.0,8.6,9,86,8,0,,25,1.11,11,14,-3,-0.35,-0.9
+ENG-Premier League,2526,Liverpool,Giovanni Leoni,ITA,DF,19-140,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Liverpool,Harvey Elliott,ENG,"FW,MF",23-036,2003,1,1,1,0.0,0.0,0,,0,1,1,2,3.0,1,0,1,90.0,89.69
+ENG-Premier League,2526,Liverpool,Hugo Ekitike,FRA,FW,23-324,2002,28,1803,64,55.6,20.0,21,77,6,7,26,1,1.68,35,25,10,0.5,0.37
+ENG-Premier League,2526,Liverpool,Ibrahima Konaté,FRA,DF,26-350,1999,34,2912,86,89.9,32.4,34,86,25,0,,1,1.71,52,40,12,0.37,0.37
+ENG-Premier League,2526,Liverpool,Jeremie Frimpong,NED,"DF,MF",25-151,2000,20,1023,51,31.6,11.4,12,75,4,8,16,2,1.5,20,13,7,0.62,0.41
+ENG-Premier League,2526,Liverpool,Joe Gomez,ENG,DF,28-352,1997,19,540,28,16.7,6.0,6,63,2,13,12,11,1.74,16,12,4,0.67,0.4
+ENG-Premier League,2526,Liverpool,Kieran Morrison,NIR,MF,19-182,2006,0,,,,,0,,0,0,,7,,,,,,
+ENG-Premier League,2526,Liverpool,Milos Kerkez,HUN,DF,22-184,2003,32,2159,67,66.6,24.0,26,79,14,6,18,4,1.53,39,32,7,0.29,-0.12
+ENG-Premier League,2526,Liverpool,Mohamed Salah,EGY,MF,33-329,1992,25,2056,82,63.5,22.8,22,87,16,3,46,2,1.76,38,33,5,0.22,-0.31
+ENG-Premier League,2526,Liverpool,Rio Ngumoha,ENG,MF,17-254,2008,17,398,23,12.3,4.4,3,66,0,14,14,18,1.29,13,6,7,1.58,1.42
+ENG-Premier League,2526,Liverpool,Ryan Gravenberch,NED,MF,23-359,2002,34,2845,84,87.8,31.6,32,87,28,2,29,0,1.65,48,39,9,0.28,-0.4
+ENG-Premier League,2526,Liverpool,Trey Nyoni,ENG,MF,18-314,2007,5,16,3,0.5,0.2,0,,0,5,3,22,2.6,0,1,-1,-5.63,-5.99
+ENG-Premier League,2526,Liverpool,Virgil van Dijk,NED,DF,34-306,1991,36,3240,90,100.0,36.0,36,90,36,0,,0,1.64,60,48,12,0.33,
+ENG-Premier League,2526,Liverpool,Wataru Endo,JPN,DF,33-090,1993,8,175,22,5.4,1.9,1,68,0,7,15,11,2.0,6,5,1,0.51,0.19
+ENG-Premier League,2526,Liverpool,Wellity Omoruyi,ESP,DF,20-118,2006,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Liverpool,Will Wright,,FW,,,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Liverpool,Ármin Pécsi,HUN,GK,21-075,2005,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Manchester City,Abdukodir Khusanov,UZB,DF,22-070,2004,19,1252,66,39.7,13.9,13,84,10,6,27,9,1.95,21,12,9,0.65,-0.82
+ENG-Premier League,2526,Manchester City,Antoine Semenyo,GHA,"MF,FW",26-123,2000,14,1195,85,37.9,13.3,14,85,8,0,,0,2.21,24,12,12,0.9,-0.39
+ENG-Premier League,2526,Manchester City,Bernardo Silva,POR,MF,31-273,1994,35,2681,77,85.1,29.8,31,84,14,4,23,0,2.11,64,28,36,1.21,0.44
+ENG-Premier League,2526,Manchester City,Charlie Gray,ENG,MF,20-077,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Manchester City,Divine Mukasa,ENG,MF,18-261,2007,2,27,14,0.9,0.3,0,,0,2,14,9,1.5,0,0,0,0.0,-1.15
+ENG-Premier League,2526,Manchester City,Ederson,BRA,GK,32-266,1993,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester City,Erling Haaland,NOR,FW,25-293,2000,34,2863,84,90.9,31.8,33,86,25,1,18,0,2.09,68,31,37,1.16,0.22
+ENG-Premier League,2526,Manchester City,Gianluigi Donnarumma,ITA,GK,27-074,1999,32,2880,90,91.4,32.0,32,90,32,0,,0,2.22,67,28,39,1.22,0.89
+ENG-Premier League,2526,Manchester City,James Trafford,ENG,GK,23-212,2002,3,270,90,8.6,3.0,3,90,3,0,,32,1.0,5,4,1,0.33,-0.89
+ENG-Premier League,2526,Manchester City,Jeremy Doku,BEL,"MF,FW",23-348,2002,27,1662,62,52.8,18.5,18,80,5,9,25,1,1.93,42,17,25,1.35,0.45
+ENG-Premier League,2526,Manchester City,John Stones,ENG,DF,31-347,1994,7,353,50,11.2,3.9,4,80,2,3,11,14,1.43,5,8,-3,-0.76,-2.15
+ENG-Premier League,2526,Manchester City,Joško Gvardiol,CRO,DF,24-107,2002,16,1302,81,41.3,14.5,15,85,12,1,34,1,2.25,35,13,22,1.52,0.64
+ENG-Premier League,2526,Manchester City,Manuel Akanji,SUI,"DF,MF",30-295,1995,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester City,Marc Guéhi,ENG,DF,25-301,2000,13,1170,90,37.1,13.0,13,90,13,0,,0,2.38,27,11,16,1.23,0.14
+ENG-Premier League,2526,Manchester City,Marcus Bettinelli,ENG,GK,33-351,1992,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Manchester City,Mateo Kovačić,CRO,MF,32-004,1994,3,31,10,1.0,0.3,0,,0,3,10,6,2.33,2,1,1,2.9,1.78
+ENG-Premier League,2526,Manchester City,Matheus Nunes,POR,DF,27-256,1998,32,2715,85,86.2,30.2,30,88,27,2,35,2,2.22,65,27,38,1.26,0.85
+ENG-Premier League,2526,Manchester City,Max Alleyne,ENG,DF,20-293,2005,2,135,68,4.3,1.5,2,68,1,0,,4,0.5,1,1,0,0.0,-1.19
+ENG-Premier League,2526,Manchester City,Nathan Aké,NED,DF,31-081,1995,16,586,37,18.6,6.5,5,86,4,11,14,17,2.13,8,7,1,0.15,-1.22
+ENG-Premier League,2526,Manchester City,Nico O’Reilly,ENG,"DF,MF",21-050,2005,33,2556,77,81.1,28.4,28,86,21,5,27,1,2.21,62,24,38,1.34,1.03
+ENG-Premier League,2526,Manchester City,Nicolás González,ESP,MF,24-127,2002,24,1479,62,47.0,16.4,16,80,9,8,25,8,2.21,38,15,23,1.4,0.48
+ENG-Premier League,2526,Manchester City,Omar Marmoush,EGY,"FW,MF",27-092,1999,19,607,32,19.3,6.7,7,63,0,12,14,6,2.05,12,5,7,1.04,-0.13
+ENG-Premier League,2526,Manchester City,Oscar Bobb,NOR,"MF,FW",22-302,2003,9,468,52,14.9,5.2,5,78,2,4,20,4,1.67,10,5,5,0.96,-0.21
+ENG-Premier League,2526,Manchester City,Phil Foden,ENG,MF,25-347,2000,30,1880,63,59.7,20.9,21,83,12,9,15,3,2.07,49,17,32,1.53,0.96
+ENG-Premier League,2526,Manchester City,Rayan Aït-Nouri,ALG,DF,24-338,2001,15,870,58,27.6,9.7,11,75,6,4,10,9,2.0,20,9,11,1.14,-0.01
+ENG-Premier League,2526,Manchester City,Rayan Cherki,FRA,MF,22-266,2003,30,1706,57,54.2,19.0,19,77,5,11,22,1,2.13,38,18,20,1.06,-0.19
+ENG-Premier League,2526,Manchester City,Reigan Heskey,ENG,FW,18-112,2008,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Manchester City,Rico Lewis,ENG,DF,21-170,2004,10,317,32,10.1,3.5,3,82,2,7,10,16,1.9,6,5,1,0.28,-0.96
+ENG-Premier League,2526,Manchester City,Rodri,ESP,MF,29-322,1996,20,1421,71,45.1,15.8,16,83,11,4,22,1,1.85,27,14,13,0.82,-0.58
+ENG-Premier League,2526,Manchester City,Ryan Mcaidoo,ENG,FW,17-320,2008,0,,,,,0,,0,0,,6,,,,,,
+ENG-Premier League,2526,Manchester City,Rúben Dias,POR,DF,28-361,1997,25,2051,82,65.1,22.8,23,88,21,2,18,2,2.2,53,20,33,1.45,0.87
+ENG-Premier League,2526,Manchester City,Stefan Ortega,GER,GK,33-185,1992,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Manchester City,Stephen Mfuni,ENG,DF,18-087,2008,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Manchester City,Sávio,BRA,MF,22-030,2004,21,618,29,19.6,6.9,5,74,1,16,16,3,2.43,10,5,5,0.73,-0.52
+ENG-Premier League,2526,Manchester City,Tijjani Reijnders,NED,MF,27-285,1998,27,1555,58,49.4,17.3,18,78,6,9,18,8,2.0,31,15,16,0.93,-0.43
+ENG-Premier League,2526,Manchester City,İlkay Gündoğan,GER,MF,35-198,1990,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester Utd,Altay Bayındır,TUR,GK,28-026,1998,6,540,90,16.7,6.0,6,90,6,0,,30,1.17,7,11,-4,-0.67,-1.3
+ENG-Premier League,2526,Manchester Utd,Amad Diallo,CIV,MF,23-303,2002,30,2161,72,66.7,24.0,25,82,15,5,25,0,1.97,46,31,15,0.62,0.62
+ENG-Premier League,2526,Manchester Utd,André Onana,CMR,GK,30-038,1996,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester Utd,Ayden Heaven,ENG,DF,19-230,2006,17,924,54,28.5,10.3,11,80,7,6,8,19,2.0,20,15,5,0.49,0.1
+ENG-Premier League,2526,Manchester Utd,Bendito Mantato,ENG,MF,18-105,2008,1,16,16,0.5,0.2,0,,0,1,16,3,1.0,0,0,0,0.0,-0.42
+ENG-Premier League,2526,Manchester Utd,Benjamin Šeško,SVN,FW,22-344,2003,30,1643,55,50.7,18.3,17,79,8,13,23,1,1.8,37,30,7,0.38,-0.07
+ENG-Premier League,2526,Manchester Utd,Bruno Fernandes,POR,MF,31-244,1994,33,2883,87,89.0,32.0,33,87,27,0,,0,1.82,60,44,16,0.5,0.75
+ENG-Premier League,2526,Manchester Utd,Bryan Mbeumo,CMR,"MF,FW",26-276,1999,31,2457,79,75.8,27.3,29,83,13,2,19,0,1.9,51,34,17,0.62,0.85
+ENG-Premier League,2526,Manchester Utd,Casemiro,BRA,MF,34-076,1992,33,2491,75,76.9,27.7,32,78,13,1,11,0,1.94,52,29,23,0.83,1.79
+ENG-Premier League,2526,Manchester Utd,Chidozie Obi-Martin,DEN,FW,18-162,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Manchester Utd,Diego León,PAR,DF,19-037,2007,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Manchester Utd,Diogo Dalot,POR,"DF,MF",27-053,1999,33,2524,76,77.9,28.0,28,85,21,5,27,1,1.85,55,38,17,0.61,0.86
+ENG-Premier League,2526,Manchester Utd,Godwill Kukonki,ENG,DF,18-093,2008,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester Utd,Harry Maguire,ENG,DF,33-066,1993,21,1473,70,45.5,16.4,17,84,11,4,13,3,1.95,30,17,13,0.79,0.69
+ENG-Premier League,2526,Manchester Utd,Jack Fletcher,ENG,MF,19-052,2007,3,108,36,3.3,1.2,0,,0,3,36,5,1.33,0,0,0,0.0,-0.43
+ENG-Premier League,2526,Manchester Utd,Jack Moorhouse,IRL,MF,20-162,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Manchester Utd,Jim Thwaites,ENG,MF,18-141,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Manchester Utd,Joshua Zirkzee,NED,"FW,MF",24-353,2001,22,598,27,18.5,6.6,5,73,2,17,14,12,1.68,9,8,1,0.15,-0.33
+ENG-Premier League,2526,Manchester Utd,Kobbie Mainoo,ENG,MF,21-021,2005,26,1482,57,45.7,16.5,14,89,12,12,20,4,2.15,32,20,12,0.73,0.58
+ENG-Premier League,2526,Manchester Utd,Leny Yoro,FRA,DF,20-178,2005,31,1723,56,53.2,19.1,18,82,9,13,20,4,1.68,28,33,-5,-0.26,-1.45
+ENG-Premier League,2526,Manchester Utd,Lisandro Martínez,ARG,DF,28-112,1998,16,1053,66,32.5,11.7,11,87,9,5,20,1,1.75,19,13,6,0.51,0.14
+ENG-Premier League,2526,Manchester Utd,Luke Shaw,ENG,DF,30-302,1995,36,3048,85,94.1,33.9,36,85,22,0,,0,1.81,60,43,17,0.5,1.44
+ENG-Premier League,2526,Manchester Utd,Manuel Ugarte,URU,MF,25-029,2001,22,887,40,27.4,9.9,8,80,3,14,17,13,1.55,12,23,-11,-1.12,-2.11
+ENG-Premier League,2526,Manchester Utd,Mason Mount,ENG,MF,27-120,1999,21,934,44,28.8,10.4,11,70,3,10,17,6,1.76,16,15,1,0.1,-0.45
+ENG-Premier League,2526,Manchester Utd,Matheus Cunha,BRA,"MF,FW",26-348,1999,32,2415,75,74.5,26.8,28,83,16,4,24,0,1.84,45,33,12,0.45,0.12
+ENG-Premier League,2526,Manchester Utd,Matthijs de Ligt,NED,DF,26-271,1999,13,1170,90,36.1,13.0,13,90,13,0,,0,1.62,21,20,1,0.08,-0.53
+ENG-Premier League,2526,Manchester Utd,Noussair Mazraoui,MAR,"DF,MF",28-177,1997,19,912,48,28.1,10.1,10,72,3,9,22,5,1.95,16,10,6,0.59,0.24
+ENG-Premier League,2526,Manchester Utd,Patrick Dorgu,DEN,MF,21-196,2004,24,1377,57,42.5,15.3,14,86,10,10,18,2,1.63,19,20,-1,-0.07,-0.84
+ENG-Premier League,2526,Manchester Utd,Senne Lammens,BEL,GK,23-307,2002,30,2700,90,83.3,30.0,30,90,30,0,,3,1.93,56,37,19,0.63,1.3
+ENG-Premier League,2526,Manchester Utd,Shea Lacey,ENG,FW,19-026,2007,2,14,7,0.4,0.2,0,,0,2,7,11,0.5,0,0,0,0.0,-0.42
+ENG-Premier League,2526,Manchester Utd,Tom Heaton,ENG,GK,40-025,1986,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Manchester Utd,Tyler Fletcher,SCO,MF,19-052,2007,1,1,1,0.0,0.0,0,,0,1,1,12,3.0,0,0,0,0.0,-0.42
+ENG-Premier League,2526,Manchester Utd,Tyler Fredricson,ENG,DF,21-076,2005,1,3,3,0.1,0.0,0,,0,1,3,10,3.0,0,0,0,0.0,-0.42
+ENG-Premier League,2526,Manchester Utd,Tyrell Malacia,NED,DF,26-266,1999,2,9,5,0.3,0.1,0,,0,2,5,24,1.5,0,1,-1,-10.0,-10.45
+ENG-Premier League,2526,Newcastle United,Aaron Ramsdale,ENG,GK,27-361,1998,12,1004,84,31.9,11.2,11,90,11,1,14,23,1.17,16,17,-1,-0.09,-0.05
+ENG-Premier League,2526,Newcastle United,Adedamola Alabi,ENG,MF,16-305,2009,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Newcastle United,Alex Murphy,IRL,DF,21-319,2004,1,2,2,0.1,0.0,0,,0,1,2,21,0.0,0,1,-1,-45.0,-44.97
+ENG-Premier League,2526,Newcastle United,Anthony Elanga,SWE,"FW,MF",24-013,2002,30,1288,43,40.9,14.3,14,70,2,16,19,1,1.1,20,27,-7,-0.49,-0.73
+ENG-Premier League,2526,Newcastle United,Anthony Gordon,ENG,FW,25-075,2001,26,1795,69,57.0,19.9,24,74,4,2,13,1,1.31,24,28,-4,-0.2,-0.33
+ENG-Premier League,2526,Newcastle United,Bruno Guimarães,BRA,MF,28-175,1997,26,2209,85,70.1,24.5,24,89,18,2,37,1,1.46,39,33,6,0.24,1.01
+ENG-Premier League,2526,Newcastle United,Dan Burn,ENG,DF,34-001,1992,26,2010,77,63.8,22.3,23,86,20,3,12,2,1.19,31,31,0,0.0,0.16
+ENG-Premier League,2526,Newcastle United,Emil Krafth,SWE,DF,31-281,1994,1,45,45,1.4,0.5,1,45,0,0,,9,0.0,1,2,-1,-2.0,-1.97
+ENG-Premier League,2526,Newcastle United,Fabian Schär,SUI,DF,34-141,1991,16,1091,68,34.6,12.1,11,88,9,5,25,3,1.75,16,13,3,0.25,0.47
+ENG-Premier League,2526,Newcastle United,Harvey Barnes,ENG,"FW,MF",28-152,1997,34,1817,53,57.7,20.2,18,80,7,16,24,1,1.24,31,28,3,0.15,0.49
+ENG-Premier League,2526,Newcastle United,Jacob Murphy,ENG,"FW,MF",31-075,1995,30,1496,50,47.5,16.6,17,71,1,13,22,3,1.27,24,18,6,0.36,0.8
+ENG-Premier League,2526,Newcastle United,Jacob Ramsey,ENG,MF,24-347,2001,25,1240,50,39.4,13.8,13,74,5,12,23,5,1.16,20,25,-5,-0.36,-0.5
+ENG-Premier League,2526,Newcastle United,Jamaal Lascelles,ENG,DF,32-180,1993,2,21,11,0.7,0.2,0,,0,2,11,3,0.5,0,2,-2,-8.57,-8.57
+ENG-Premier League,2526,Newcastle United,Joe Willock,ENG,MF,26-263,1999,22,855,39,27.1,9.5,9,68,0,13,19,12,1.45,12,15,-3,-0.32,-0.36
+ENG-Premier League,2526,Newcastle United,Joelinton,BRA,MF,29-269,1996,26,1861,72,59.1,20.7,22,80,12,4,24,3,1.5,33,26,7,0.34,0.97
+ENG-Premier League,2526,Newcastle United,John Ruddy,ENG,GK,39-198,1986,0,,,,,0,,0,0,,8,,,,,,
+ENG-Premier League,2526,Newcastle United,Kieran Trippier,ENG,DF,35-233,1990,19,1501,79,47.7,16.7,17,84,11,2,35,7,0.95,19,26,-7,-0.42,-0.69
+ENG-Premier League,2526,Newcastle United,Leo Shahar,ENG,DF,19-053,2007,0,,,,,0,,0,0,,11,,,,,,
+ENG-Premier League,2526,Newcastle United,Lewis Hall,ENG,DF,21-244,2004,27,1911,71,60.7,21.2,21,86,16,6,19,4,1.3,30,35,-5,-0.24,-0.45
+ENG-Premier League,2526,Newcastle United,Lewis Miley,ENG,"MF,DF",20-009,2006,23,1496,65,47.5,16.6,15,88,13,8,22,5,1.3,25,22,3,0.18,0.45
+ENG-Premier League,2526,Newcastle United,Malick Thiaw,GER,DF,24-275,2001,32,2695,84,85.6,29.9,30,88,28,2,24,3,1.25,43,48,-5,-0.17,-0.76
+ENG-Premier League,2526,Newcastle United,Nick Pope,ENG,GK,34-021,1992,24,2146,89,68.1,23.8,24,89,23,0,,6,1.29,33,34,-1,-0.04,0.05
+ENG-Premier League,2526,Newcastle United,Nick Woltemade,GER,"FW,MF",24-085,2002,30,1692,56,53.7,18.8,21,74,3,9,16,1,1.23,28,27,1,0.05,0.24
+ENG-Premier League,2526,Newcastle United,Park Seungsoo,KOR,MF,19-054,2007,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Newcastle United,Sandro Tonali,ITA,MF,26-002,2000,33,2392,72,75.9,26.6,29,81,15,4,12,0,1.27,29,36,-7,-0.26,-0.86
+ENG-Premier League,2526,Newcastle United,Sean Neave,ENG,FW,18-348,2007,0,,,,,0,,0,0,,12,,,,,,
+ENG-Premier League,2526,Newcastle United,Sven Botman,NED,DF,26-118,2000,22,1565,71,49.7,17.4,18,84,14,4,15,5,1.36,21,23,-2,-0.12,-0.12
+ENG-Premier League,2526,Newcastle United,Valentino Livramento,ENG,DF,23-179,2002,17,1328,78,42.2,14.8,14,88,12,3,33,0,1.47,22,14,8,0.54,1.04
+ENG-Premier League,2526,Newcastle United,William Osula,DEN,FW,22-279,2003,21,600,29,19.0,6.7,5,79,2,16,13,2,1.0,8,12,-4,-0.6,-0.67
+ENG-Premier League,2526,Newcastle United,Yoane Wissa,COD,FW,29-249,1996,16,480,30,15.2,5.3,4,70,0,12,17,4,1.06,9,9,0,0.0,0.07
+ENG-Premier League,2526,Nottingham Forest,Angus Gunn,SCO,GK,30-108,1996,1,45,45,1.4,0.5,0,,0,1,45,13,1.0,0,0,0,0.0,0.06
+ENG-Premier League,2526,Nottingham Forest,Arnaud Kalimuendo,FRA,FW,24-110,2002,9,96,11,3.0,1.1,0,,0,9,11,9,0.22,0,3,-3,-2.81,-2.84
+ENG-Premier League,2526,Nottingham Forest,Callum Hudson-Odoi,ENG,MF,25-184,2000,30,1841,61,58.4,20.5,21,75,4,9,31,0,1.0,21,26,-5,-0.24,-0.45
+ENG-Premier League,2526,Nottingham Forest,Chris Wood,NZL,FW,34-154,1991,12,753,63,23.9,8.4,9,76,0,3,23,0,1.25,11,10,1,0.12,0.23
+ENG-Premier League,2526,Nottingham Forest,Dan Ndoye,SUI,MF,25-197,2000,24,1173,49,37.2,13.0,14,71,3,10,18,4,1.08,15,17,-2,-0.15,-0.15
+ENG-Premier League,2526,Nottingham Forest,Dilane Bakwa,FRA,MF,23-257,2002,12,469,39,14.9,5.2,5,64,0,7,21,7,0.83,7,9,-2,-0.38,-0.38
+ENG-Premier League,2526,Nottingham Forest,Douglas Luiz,BRA,MF,28-001,1998,8,315,39,10.0,3.5,5,51,0,3,19,6,0.63,1,7,-6,-1.71,-1.84
+ENG-Premier League,2526,Nottingham Forest,Elliot Anderson,ENG,MF,23-185,2002,35,3087,88,98.0,34.3,34,89,31,1,45,0,1.2,42,45,-3,-0.09,-1.52
+ENG-Premier League,2526,Nottingham Forest,Eric da Silva Moreira,GER,DF,20-007,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Nottingham Forest,Ibrahim Sangaré,CIV,MF,28-159,1997,26,1990,77,63.2,22.1,24,82,16,2,8,3,1.38,30,24,6,0.27,0.89
+ENG-Premier League,2526,Nottingham Forest,Igor Jesus,BRA,FW,25-074,2001,34,2043,60,64.9,22.7,25,73,4,9,24,0,1.24,32,32,0,0.0,0.16
+ENG-Premier League,2526,Nottingham Forest,Jair Cunha,BRA,DF,21-064,2005,6,358,60,11.4,4.0,4,69,2,2,42,14,1.67,12,5,7,1.76,2.05
+ENG-Premier League,2526,Nottingham Forest,James Mcatee,ENG,MF,23-204,2002,11,270,25,8.6,3.0,2,75,1,9,13,21,0.73,3,9,-6,-2.0,-2.12
+ENG-Premier League,2526,Nottingham Forest,John,BRA,GK,30-086,1996,5,437,87,13.9,4.9,5,87,4,0,,12,0.6,5,8,-3,-0.62,-0.65
+ENG-Premier League,2526,Nottingham Forest,Jota Silva,POR,FW,26-282,1999,1,12,12,0.4,0.1,0,,0,1,12,0,3.0,0,0,0,0.0,0.06
+ENG-Premier League,2526,Nottingham Forest,Lorenzo Lucca,ITA,FW,25-242,2000,3,121,40,3.8,1.3,1,70,0,2,26,2,0.33,1,1,0,0.0,0.06
+ENG-Premier League,2526,Nottingham Forest,Luca Netz,GER,DF,22-360,2003,4,164,41,5.2,1.8,1,90,1,3,25,6,1.5,5,1,4,2.2,2.38
+ENG-Premier League,2526,Nottingham Forest,Matz Sels,BEL,GK,34-073,1992,28,2398,86,76.1,26.6,27,88,26,1,13,3,1.36,38,34,4,0.15,0.87
+ENG-Premier League,2526,Nottingham Forest,Morato,BRA,DF,24-314,2001,18,1075,60,34.1,11.9,11,89,10,7,14,16,1.39,9,18,-9,-0.75,-1.06
+ENG-Premier League,2526,Nottingham Forest,Morgan Gibbs-White,ENG,MF,26-103,2000,35,2917,83,92.6,32.4,33,86,18,2,33,0,1.2,39,41,-2,-0.06,-0.06
+ENG-Premier League,2526,Nottingham Forest,Murillo,BRA,DF,23-310,2002,25,2130,85,67.6,23.7,25,85,22,0,,1,1.24,29,29,0,0.0,0.18
+ENG-Premier League,2526,Nottingham Forest,Neco Williams,WAL,DF,25-027,2001,34,2934,86,93.1,32.6,33,88,30,1,46,0,1.24,41,42,-1,-0.03,0.39
+ENG-Premier League,2526,Nottingham Forest,Nicolás Domínguez,ARG,MF,27-316,1998,24,1035,43,32.9,11.5,15,61,1,9,14,4,1.33,14,17,-3,-0.26,-0.3
+ENG-Premier League,2526,Nottingham Forest,Nicolò Savona,ITA,DF,23-052,2003,14,1028,73,32.6,11.4,11,85,9,3,31,4,0.93,13,18,-5,-0.44,-0.56
+ENG-Premier League,2526,Nottingham Forest,Nikola Milenković,SRB,DF,28-210,1997,35,3105,89,98.6,34.5,34,90,34,1,45,0,1.2,42,46,-4,-0.12,-4.12
+ENG-Premier League,2526,Nottingham Forest,Ola Aina,NGA,DF,29-214,1996,18,1588,88,50.4,17.6,18,88,15,0,,0,1.39,27,19,8,0.45,1.03
+ENG-Premier League,2526,Nottingham Forest,Oleksandr Zinchenko,UKR,DF,29-146,1996,5,353,71,11.2,3.9,4,86,3,1,10,3,0.2,1,6,-5,-1.27,-1.37
+ENG-Premier League,2526,Nottingham Forest,Omari Hutchinson,ENG,MF,22-192,2003,28,1515,54,48.1,16.8,15,79,8,13,26,5,1.25,22,20,2,0.12,0.34
+ENG-Premier League,2526,Nottingham Forest,Ryan Yates,ENG,MF,28-170,1997,20,546,27,17.3,6.1,2,77,1,18,22,9,1.5,13,6,7,1.15,1.46
+ENG-Premier League,2526,Nottingham Forest,Stefan Ortega,GER,GK,33-185,1992,3,270,90,8.6,3.0,3,90,3,0,,5,0.33,1,4,-3,-1.0,-1.03
+ENG-Premier League,2526,Nottingham Forest,Taiwo Awoniyi,NGA,FW,28-271,1997,14,372,27,11.8,4.1,2,68,1,12,20,8,1.29,8,3,5,1.21,1.44
+ENG-Premier League,2526,Nottingham Forest,Willy Boly,CIV,DF,35-096,1991,0,,,,,0,,0,0,,8,,,,,,
+ENG-Premier League,2526,Nottingham Forest,Zach Abbott,ENG,DF,19-362,2006,3,164,55,5.2,1.8,2,60,0,1,45,11,1.0,2,4,-2,-1.1,-1.1
+ENG-Premier League,2526,Sunderland,Anthony Patterson,ENG,GK,26-000,2000,0,,,,,0,,0,0,,23,,,,,,
+ENG-Premier League,2526,Sunderland,Arthur Masuaku,COD,DF,32-184,1993,3,126,42,3.9,1.4,2,58,0,1,11,8,1.33,1,2,-1,-0.71,-0.48
+ENG-Premier League,2526,Sunderland,Bertrand Traoré,BFA,"MF,FW",30-246,1995,12,632,53,19.5,7.0,9,64,0,3,19,3,1.75,7,9,-2,-0.28,-0.04
+ENG-Premier League,2526,Sunderland,Brian Brobbey,NED,FW,24-098,2002,29,1791,62,55.3,19.9,20,79,6,9,22,2,1.17,17,28,-11,-0.55,-0.68
+ENG-Premier League,2526,Sunderland,Chemsdine Talbi,MAR,"MF,FW",21-001,2005,27,1530,57,47.2,17.0,16,78,2,11,25,3,1.41,21,14,7,0.41,1.25
+ENG-Premier League,2526,Sunderland,Chris Rigg,ENG,MF,18-326,2007,16,746,47,23.0,8.3,11,65,2,5,6,18,1.63,8,11,-3,-0.36,-0.15
+ENG-Premier League,2526,Sunderland,Dan Neil,ENG,MF,24-148,2001,3,14,5,0.4,0.2,0,,0,3,5,19,1.33,0,0,0,0.0,0.25
+ENG-Premier League,2526,Sunderland,Daniel Ballard,NIR,DF,26-230,1999,29,2149,74,66.3,23.9,24,82,20,5,35,0,1.21,29,34,-5,-0.21,0.12
+ENG-Premier League,2526,Sunderland,Dennis Cirkin,LVA,DF,24-034,2002,8,323,40,10.0,3.6,3,79,2,5,17,9,0.88,2,2,0,0.0,0.28
+ENG-Premier League,2526,Sunderland,Eliezer Mayenda,ESP,"FW,MF",21-002,2005,20,759,38,23.4,8.4,8,74,1,12,14,16,1.25,8,9,-1,-0.12,0.17
+ENG-Premier League,2526,Sunderland,Enzo Le Fée,FRA,"MF,FW",26-096,2000,34,2751,81,84.9,30.6,31,87,24,3,16,0,1.38,32,41,-9,-0.29,-0.29
+ENG-Premier League,2526,Sunderland,Granit Xhaka,SUI,MF,33-225,1992,32,2724,85,84.1,30.3,30,89,28,2,29,0,1.41,33,37,-4,-0.13,0.74
+ENG-Premier League,2526,Sunderland,Habib Diarra,SEN,MF,22-127,2004,18,1361,76,42.0,15.1,15,85,8,3,30,1,1.22,15,19,-4,-0.26,-0.03
+ENG-Premier League,2526,Sunderland,Harrison Jones,ENG,MF,21-136,2004,0,,,,,0,,0,0,,15,,,,,,
+ENG-Premier League,2526,Sunderland,Jack Whittaker,ENG,MF,19-208,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Sunderland,Jaydon Jones,ENG,MF,19-188,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Sunderland,Jenson Jones,ENG,DF,25-192,2000,0,,,,,0,,0,0,,7,,,,,,
+ENG-Premier League,2526,Sunderland,Jenson Seelt,NED,DF,22-352,2003,2,134,67,4.1,1.5,1,52,0,1,82,1,1.5,0,2,-2,-1.34,-1.14
+ENG-Premier League,2526,Sunderland,Jocelin Ta Bi,CIV,MF,21-090,2005,1,38,38,1.2,0.4,1,38,0,0,,2,0.0,0,0,0,0.0,0.25
+ENG-Premier League,2526,Sunderland,Leo Fuhr Hjelde,NOR,DF,22-257,2003,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Sunderland,Luke O'Nien,ENG,DF,31-170,1994,10,411,41,12.7,4.6,4,90,4,6,9,17,1.3,7,5,2,0.44,0.79
+ENG-Premier League,2526,Sunderland,Lutsharel Geertruida,NED,"DF,MF",25-296,2000,26,1513,58,46.7,16.8,15,87,12,11,20,7,1.23,11,21,-10,-0.59,-0.65
+ENG-Premier League,2526,Sunderland,Marc Guiu,ESP,FW,20-126,2006,2,15,8,0.5,0.2,0,,0,2,8,1,1.5,1,1,0,0.0,0.25
+ENG-Premier League,2526,Sunderland,Melker Ellborg,SWE,GK,22-353,2003,3,270,90,8.3,3.0,3,90,3,0,,9,2.0,3,2,1,0.33,0.64
+ENG-Premier League,2526,Sunderland,Milan Aleksić,SRB,FW,20-253,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Sunderland,Nilson Angulo,ECU,MF,22-325,2003,6,268,45,8.3,3.0,3,78,0,3,11,0,0.83,1,4,-3,-1.01,-0.83
+ENG-Premier League,2526,Sunderland,Noah Sadiki,COD,MF,21-144,2004,31,2723,88,84.0,30.3,31,88,25,0,,0,1.42,34,40,-6,-0.2,0.32
+ENG-Premier League,2526,Sunderland,Nordi Mukiele,FRA,DF,28-190,1997,30,2604,87,80.4,28.9,30,87,27,0,,1,1.27,29,38,-9,-0.31,-0.31
+ENG-Premier League,2526,Sunderland,Omar Alderete,PAR,DF,29-135,1996,32,2776,87,85.7,30.8,31,88,27,1,38,1,1.34,30,40,-10,-0.32,-0.52
+ENG-Premier League,2526,Sunderland,Patrick Roberts,ENG,"FW,MF",29-094,1997,1,28,28,0.9,0.3,0,,0,1,28,2,0.0,0,1,-1,-3.21,-2.99
+ENG-Premier League,2526,Sunderland,Reinildo Mandava,MOZ,DF,32-109,1994,23,1786,78,55.1,19.8,21,83,17,2,23,0,1.48,23,24,-1,-0.05,0.44
+ENG-Premier League,2526,Sunderland,Robin Roefs,NED,GK,23-113,2003,33,2970,90,91.7,33.0,33,90,33,0,,0,1.27,34,44,-10,-0.3,-0.64
+ENG-Premier League,2526,Sunderland,Romaine Mundle,ENG,MF,23-016,2003,14,411,29,12.7,4.6,2,66,0,12,23,1,1.14,5,11,-6,-1.31,-1.22
+ENG-Premier League,2526,Sunderland,Simon Adingra,CIV,"MF,FW",24-129,2002,14,653,47,20.2,7.3,9,64,0,5,16,8,1.07,6,8,-2,-0.28,-0.03
+ENG-Premier League,2526,Sunderland,Simon Moore,ENG,GK,35-356,1990,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Sunderland,Timur Tuterov,UKR,MF,20-333,2005,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Sunderland,Trai Hume,NIR,"DF,MF",24-053,2002,36,2887,80,89.1,32.1,32,88,25,4,22,0,1.33,31,40,-9,-0.28,-0.28
+ENG-Premier League,2526,Sunderland,Wilson Isidor,HAI,FW,25-256,2000,30,1121,37,34.6,12.5,11,71,0,19,18,4,1.33,16,17,-1,-0.08,0.26
+ENG-Premier League,2526,Tottenham Hotspur,Antonín Kinský,CZE,GK,23-058,2003,4,360,90,11.4,4.0,4,90,4,0,,30,1.75,5,4,1,0.25,0.57
+ENG-Premier League,2526,Tottenham Hotspur,Archie Gray,ENG,"MF,DF",20-059,2006,23,1469,64,46.6,16.3,18,78,9,5,12,9,0.74,18,28,-10,-0.61,-0.67
+ENG-Premier League,2526,Tottenham Hotspur,Ben Davies,WAL,DF,33-016,1993,3,137,46,4.3,1.5,2,53,0,1,32,11,0.33,1,3,-2,-1.31,-1.1
+ENG-Premier League,2526,Tottenham Hotspur,Brandon Austin,ENG,GK,27-122,1999,0,,,,,0,,0,0,,9,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Brennan Johnson,WAL,"MF,FW",24-352,2001,16,610,38,19.4,6.8,6,77,1,10,15,2,1.38,13,5,8,1.18,1.78
+ENG-Premier League,2526,Tottenham Hotspur,Callum Olusesi,ENG,MF,19-113,2007,1,15,15,0.5,0.2,0,,0,1,15,7,1.0,1,0,1,6.0,6.29
+ENG-Premier League,2526,Tottenham Hotspur,Conor Gallagher,ENG,MF,26-093,2000,13,923,71,29.3,10.3,11,79,3,2,28,0,0.69,10,20,-10,-0.98,-1.02
+ENG-Premier League,2526,Tottenham Hotspur,Cristian Romero,ARG,DF,28-013,1998,23,1868,81,59.3,20.8,22,84,15,1,31,0,1.0,26,31,-5,-0.24,0.04
+ENG-Premier League,2526,Tottenham Hotspur,Dane Scarlett,ENG,FW,22-047,2004,2,9,5,0.3,0.1,0,,0,2,5,9,1.0,1,0,1,10.0,10.29
+ENG-Premier League,2526,Tottenham Hotspur,Destiny Udogie,ITA,"DF,MF",23-163,2002,17,1098,65,34.9,12.2,11,84,7,6,29,1,0.94,16,22,-6,-0.49,-0.36
+ENG-Premier League,2526,Tottenham Hotspur,Djed Spence,ENG,"DF,MF",25-274,2000,27,1937,72,61.5,21.5,22,83,15,5,23,4,1.19,28,31,-3,-0.14,0.31
+ENG-Premier League,2526,Tottenham Hotspur,Dominic Solanke,ENG,FW,28-238,1997,15,1001,67,31.8,11.1,11,83,7,4,23,0,0.87,11,21,-10,-0.9,-0.94
+ENG-Premier League,2526,Tottenham Hotspur,Guglielmo Vicario,ITA,GK,29-215,1996,31,2790,90,88.6,31.0,31,90,31,0,,0,0.97,40,50,-10,-0.32,-0.57
+ENG-Premier League,2526,Tottenham Hotspur,James Maddison,ENG,"FW,MF",29-168,1996,0,,,,,0,,0,0,,3,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,James Rowswell,ENG,DF,19-301,2006,1,1,1,0.0,0.0,0,,0,1,1,6,1.0,0,0,0,0.0,0.26
+ENG-Premier League,2526,Tottenham Hotspur,James Wilson,SCO,FW,19-065,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,João Palhinha,POR,"MF,DF",30-305,1995,30,1951,65,61.9,21.7,20,84,13,10,26,2,1.13,29,34,-5,-0.23,0.07
+ENG-Premier League,2526,Tottenham Hotspur,Jun'ai Byfield,ENG,DF,17-155,2008,1,1,1,0.0,0.0,0,,0,1,1,5,1.0,0,0,0,0.0,0.26
+ENG-Premier League,2526,Tottenham Hotspur,Kevin Danso,AUT,DF,27-233,1998,21,1224,58,38.9,13.6,14,84,11,7,8,10,1.38,17,23,-6,-0.44,-0.3
+ENG-Premier League,2526,Tottenham Hotspur,Kōta Takai,JPN,DF,21-248,2004,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Luca Williams Barnett,ENG,FW,17-221,2008,0,,,,,0,,0,0,,6,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Lucas Bergvall,SWE,MF,20-097,2006,22,955,43,30.3,10.6,11,66,0,11,20,3,1.18,14,18,-4,-0.38,-0.17
+ENG-Premier League,2526,Tottenham Hotspur,Luka Vušković,CRO,DF,19-075,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Manor Solomon,ISR,"FW,MF",26-290,1999,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Mathys Tel,FRA,"MF,FW",21-013,2005,28,1103,39,35.0,12.3,10,77,2,18,19,7,0.96,23,20,3,0.24,0.77
+ENG-Premier League,2526,Tottenham Hotspur,Micky van de Ven,NED,DF,25-021,2001,32,2771,87,88.0,30.8,32,87,29,0,,1,1.06,40,44,-4,-0.13,1.06
+ENG-Premier League,2526,Tottenham Hotspur,Mohammed Kudus,GHA,"MF,FW",25-281,2000,19,1535,81,48.7,17.1,19,81,8,0,,0,1.37,22,20,2,0.12,0.73
+ENG-Premier League,2526,Tottenham Hotspur,Pape Matar Sarr,SEN,MF,23-238,2002,24,1357,57,43.1,15.1,13,89,11,11,19,2,1.08,20,23,-3,-0.2,0.1
+ENG-Premier League,2526,Tottenham Hotspur,Pedro Porro,ESP,DF,26-239,1999,31,2526,81,80.2,28.1,29,86,23,2,21,0,1.16,37,37,0,0.0,1.3
+ENG-Premier League,2526,Tottenham Hotspur,Radu Drăgușin,ROU,DF,24-096,2002,9,516,57,16.4,5.7,5,90,4,4,17,9,1.0,6,13,-7,-1.22,-1.15
+ENG-Premier League,2526,Tottenham Hotspur,Randal Kolo Muani,FRA,"FW,MF",27-156,1998,27,1488,55,47.2,16.5,19,68,3,8,26,2,0.81,16,28,-12,-0.73,-0.89
+ENG-Premier League,2526,Tottenham Hotspur,Richarlison,BRA,"FW,MF",29-000,1997,29,1712,59,54.3,19.0,17,83,10,12,25,1,1.17,26,24,2,0.11,0.79
+ENG-Premier League,2526,Tottenham Hotspur,Rio Kyerematen,ENG,MF,20-335,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Rodrigo Bentancur,URU,MF,28-319,1997,23,1632,71,51.8,18.1,20,78,10,3,21,1,1.35,25,22,3,0.17,0.88
+ENG-Premier League,2526,Tottenham Hotspur,Souza,BRA,MF,19-328,2006,4,144,36,4.6,1.6,2,49,0,2,24,6,0.25,1,3,-2,-1.25,-1.04
+ENG-Premier League,2526,Tottenham Hotspur,Wilson Odobert,FRA,"MF,FW",21-163,2004,24,985,41,31.3,10.9,10,68,1,14,22,2,1.08,16,13,3,0.27,0.77
+ENG-Premier League,2526,Tottenham Hotspur,Xavi Simons,NED,"MF,FW",23-019,2003,28,1755,63,55.7,19.5,19,78,10,9,30,0,0.82,26,33,-7,-0.36,-0.23
+ENG-Premier League,2526,Tottenham Hotspur,Yusuf Akhamrich,ENG,MF,20-247,2005,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Tottenham Hotspur,Yves Bissouma,MLI,MF,29-253,1996,11,603,55,19.1,6.7,7,68,1,4,32,1,0.82,6,17,-11,-1.64,-1.71
+ENG-Premier League,2526,West Ham United,Aaron Wan-Bissaka,COD,"DF,MF",28-165,1997,23,1929,84,61.2,21.4,21,88,18,2,36,4,1.04,27,40,-13,-0.61,-0.16
+ENG-Premier League,2526,West Ham United,Adama Traoré,ESP,"FW,MF",30-105,1996,9,121,13,3.8,1.3,0,,0,9,13,3,1.22,1,5,-4,-2.98,-2.53
+ENG-Premier League,2526,West Ham United,Airidas Golambeckis,ENG,DF,18-187,2007,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,West Ham United,Alphonse Areola,FRA,GK,33-072,1993,20,1800,90,57.1,20.0,20,90,20,0,,15,0.85,25,37,-12,-0.6,-0.13
+ENG-Premier League,2526,West Ham United,Andy Irving,SCO,MF,25-362,2000,7,158,23,5.0,1.8,2,62,0,5,7,8,0.71,3,4,-1,-0.57,-0.03
+ENG-Premier League,2526,West Ham United,Axel Disasi,FRA,DF,28-060,1998,11,990,90,31.4,11.0,11,90,11,0,,0,1.45,13,13,0,0.0,0.79
+ENG-Premier League,2526,West Ham United,Callum Marshall,NIR,FW,21-163,2004,2,60,30,1.9,0.7,0,,0,2,30,4,0.0,0,2,-2,-3.0,-2.5
+ENG-Premier League,2526,West Ham United,Callum Wilson,ENG,"FW,MF",34-072,1992,29,1110,38,35.2,12.3,10,67,1,19,23,5,1.17,19,21,-2,-0.16,0.59
+ENG-Premier League,2526,West Ham United,Crysencio Summerville,NED,"MF,FW",24-192,2001,28,2200,79,69.8,24.4,26,83,11,2,19,0,1.18,30,38,-8,-0.33,0.71
+ENG-Premier League,2526,West Ham United,Edson Álvarez,MEX,"DF,MF",28-198,1997,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,West Ham United,El Hadji Malick Diouf,SEN,"DF,MF",21-133,2004,29,2437,84,77.4,27.1,27,88,21,2,33,0,1.1,34,43,-9,-0.33,0.93
+ENG-Premier League,2526,West Ham United,Ezra Mayers,BRB,DF,19-114,2007,6,117,20,3.7,1.3,0,,0,6,20,8,0.33,0,3,-3,-2.31,-1.83
+ENG-Premier League,2526,West Ham United,Finlay Herrick,ENG,GK,20-112,2006,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,West Ham United,Freddie Potts,ENG,MF,22-240,2003,22,1171,53,37.2,13.0,12,77,4,10,25,8,1.09,17,25,-8,-0.61,-0.11
+ENG-Premier League,2526,West Ham United,George Earthy,ENG,MF,21-247,2004,1,9,9,0.3,0.1,0,,0,1,9,5,0.0,0,1,-1,-10.0,-9.48
+ENG-Premier League,2526,West Ham United,Guido Rodríguez,ARG,MF,32-028,1994,6,180,30,5.7,2.0,2,67,0,4,12,15,0.67,1,2,-1,-0.5,0.05
+ENG-Premier League,2526,West Ham United,Igor,BRA,DF,28-092,1998,4,105,26,3.3,1.2,1,90,1,3,5,9,2.0,4,3,1,0.86,1.45
+ENG-Premier League,2526,West Ham United,James Ward-Prowse,ENG,MF,31-190,1994,5,413,83,13.1,4.6,5,83,2,0,,1,0.6,2,11,-9,-1.96,-1.63
+ENG-Premier League,2526,West Ham United,Jarrod Bowen,ENG,"MF,FW",29-141,1996,35,3133,90,99.5,34.8,35,90,29,0,,0,1.03,41,59,-18,-0.52,4.78
+ENG-Premier League,2526,West Ham United,Jean-Clair Todibo,FRA,DF,26-131,1999,21,1699,81,53.9,18.9,20,85,15,1,1,7,1.1,25,33,-8,-0.42,0.26
+ENG-Premier League,2526,West Ham United,Keiber Lamadrid,VEN,MF,22-173,2003,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,West Ham United,Konstantinos Mavropanos,GRE,DF,28-150,1997,28,2264,81,71.9,25.2,24,90,24,4,26,3,1.04,30,40,-10,-0.4,0.52
+ENG-Premier League,2526,West Ham United,Kyle Walker-Peters,ENG,DF,29-027,1997,22,1293,59,41.0,14.4,14,84,11,8,14,13,1.05,17,25,-8,-0.56,-0.02
+ENG-Premier League,2526,West Ham United,Lucas Paquetá,BRA,"MF,FW",28-256,1997,18,1511,84,48.0,16.8,18,84,8,0,,0,0.67,18,32,-14,-0.83,-0.56
+ENG-Premier League,2526,West Ham United,Luis Guilherme,BRA,FW,20-090,2006,5,125,25,4.0,1.4,1,45,0,4,20,3,0.4,2,2,0,0.0,0.57
+ENG-Premier League,2526,West Ham United,Mads Hermansen,DEN,GK,25-303,2000,15,1350,90,42.9,15.0,15,90,15,0,,20,1.27,17,24,-7,-0.47,0.13
+ENG-Premier League,2526,West Ham United,Mateus Fernandes,POR,MF,21-304,2004,33,2746,83,87.2,30.5,32,85,20,1,26,0,1.09,36,46,-10,-0.33,1.68
+ENG-Premier League,2526,West Ham United,Max Kilman,ENG,DF,28-352,1997,21,1561,74,49.6,17.3,17,90,17,4,8,10,0.95,18,37,-19,-1.1,-1.1
+ENG-Premier League,2526,West Ham United,Mohamadou Kanté,FRA,MF,20-232,2005,9,44,5,1.4,0.5,0,,0,9,5,12,0.89,0,0,0,0.0,0.55
+ENG-Premier League,2526,West Ham United,Nayef Aguerd,MAR,DF,30-041,1996,2,180,90,5.7,2.0,2,90,2,0,,0,0.0,1,8,-7,-3.5,-3.14
+ENG-Premier League,2526,West Ham United,Niclas Füllkrug,GER,FW,33-090,1993,8,409,51,13.0,4.5,5,69,1,3,21,2,0.63,2,11,-9,-1.98,-1.65
+ENG-Premier League,2526,West Ham United,Oliver Scarles,ENG,"DF,MF",20-149,2005,13,659,51,20.9,7.3,9,69,4,4,9,14,0.85,8,16,-8,-1.09,-0.7
+ENG-Premier League,2526,West Ham United,Pablo,BRA,"MF,FW",22-128,2004,11,726,66,23.0,8.1,9,76,2,2,20,1,1.55,11,10,1,0.12,0.87
+ENG-Premier League,2526,West Ham United,Soungoutou Magassa,FRA,MF,22-214,2003,22,981,45,31.1,10.9,11,74,2,11,15,9,0.73,11,23,-12,-1.1,-0.81
+ENG-Premier League,2526,West Ham United,Tomáš Souček,CZE,MF,31-072,1995,32,1958,61,62.2,21.8,21,83,13,11,19,0,1.09,29,38,-9,-0.41,0.34
+ENG-Premier League,2526,West Ham United,Valentín Castellanos,ARG,FW,27-219,1998,15,1166,78,37.0,13.0,15,78,3,0,,0,1.47,18,15,3,0.23,1.23
+ENG-Premier League,2526,West Ham United,Łukasz Fabiański,POL,GK,41-022,1985,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Wolves,Adam Armstrong,ENG,"FW,MF",29-089,1997,12,996,83,30.7,11.1,12,83,7,0,,0,0.83,7,18,-11,-0.99,0.21
+ENG-Premier League,2526,Wolves,Alfie Brooks,SRB,GK,22-207,2003,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Wolves,Alfie Pond,ENG,DF,22-070,2004,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Wolves,André,BRA,MF,24-298,2001,33,2582,78,79.7,28.7,28,86,22,5,34,0,0.48,17,51,-34,-1.19,-0.23
+ENG-Premier League,2526,Wolves,Angel Gomes,ENG,"MF,FW",25-252,2000,11,396,36,12.2,4.4,6,56,0,5,13,1,0.91,3,7,-4,-0.91,0.26
+ENG-Premier League,2526,Wolves,Daniel Bentley,ENG,GK,32-301,1993,3,270,90,8.3,3.0,3,90,3,0,,4,0.33,1,7,-6,-2.0,-0.94
+ENG-Premier League,2526,Wolves,David Møller Wolfe,NOR,"MF,DF",24-017,2002,20,892,45,27.5,9.9,9,80,4,11,16,15,0.45,4,21,-17,-1.72,-0.8
+ENG-Premier League,2526,Wolves,Emmanuel Agbadou,CIV,DF,28-327,1997,14,1101,79,34.0,12.2,12,85,11,2,38,4,0.14,6,27,-21,-1.72,-0.88
+ENG-Premier League,2526,Wolves,Enso Gonzalez,PAR,FW,21-110,2005,0,,,,,0,,0,0,,4,,,,,,
+ENG-Premier League,2526,Wolves,Ethan Sutherland,SCO,FW,20-015,2006,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Wolves,Fer López,ESP,MF,21-351,2004,9,235,26,7.3,2.6,2,55,0,7,18,11,0.11,3,9,-6,-2.3,-1.25
+ENG-Premier League,2526,Wolves,Hugo Bueno,ESP,"MF,DF",23-234,2002,33,2343,71,72.3,26.0,26,84,17,7,23,0,0.55,20,44,-24,-0.92,0.78
+ENG-Premier League,2526,Wolves,Hwang Hee-chan,KOR,"FW,MF",30-104,1996,24,1278,53,39.4,14.2,16,71,0,8,17,7,0.33,8,27,-19,-1.34,-0.33
+ENG-Premier League,2526,Wolves,Jackson Tchatchoua,CMR,"MF,DF",24-238,2001,31,1845,60,56.9,20.5,19,82,14,12,24,4,0.55,17,37,-20,-0.98,0.38
+ENG-Premier League,2526,Wolves,Jean-Ricner Bellegarde,HAI,"MF,FW",27-317,1998,25,1236,49,38.1,13.7,15,68,1,10,22,2,0.44,10,30,-20,-1.46,-0.51
+ENG-Premier League,2526,Wolves,Jerome Abbey,ENG,MF,16-236,2009,0,,,,,0,,0,0,,1,,,,,,
+ENG-Premier League,2526,Wolves,Jhon Arias,COL,"FW,MF",28-231,1997,23,1124,49,34.7,12.5,14,71,2,9,15,1,0.35,11,21,-10,-0.8,0.52
+ENG-Premier League,2526,Wolves,Josh Gracey,NIR,GK,18-147,2007,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Wolves,José Sá,POR,GK,33-113,1993,21,1890,90,58.3,21.0,21,90,21,0,,11,0.71,18,35,-17,-0.81,0.79
+ENG-Premier League,2526,Wolves,João Gomes,BRA,MF,25-087,2001,34,2739,81,84.5,30.4,31,86,22,3,24,1,0.5,20,55,-35,-1.15,-0.07
+ENG-Premier League,2526,Wolves,Jørgen Strand Larsen,NOR,FW,26-093,2000,22,1404,64,43.3,15.6,14,83,7,8,31,0,0.36,6,26,-20,-1.28,-0.25
+ENG-Premier League,2526,Wolves,Ki-Jana Hoever,NED,"MF,DF",24-112,2002,8,425,53,13.1,4.7,6,65,0,2,17,9,0.0,3,13,-10,-2.12,-1.13
+ENG-Premier League,2526,Wolves,Ladislav Krejčí,CZE,"DF,MF",27-020,1999,26,2201,85,67.9,24.5,25,86,20,1,48,2,0.54,18,43,-25,-1.02,0.36
+ENG-Premier League,2526,Wolves,Luke Rawlings,ENG,MF,18-036,2008,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Wolves,Marshall Munetsi,ZIM,"MF,FW",29-322,1996,13,875,67,27.0,9.7,9,86,6,4,24,1,0.15,6,19,-13,-1.34,-0.27
+ENG-Premier League,2526,Wolves,Mateus Mane,POR,MF,18-236,2007,25,1615,65,49.8,17.9,17,84,13,8,23,0,0.64,14,28,-14,-0.78,0.72
+ENG-Premier League,2526,Wolves,Matt Doherty,IRL,"DF,MF",34-114,1992,11,787,72,24.3,8.7,11,72,3,0,,15,0.45,2,15,-13,-1.49,-0.46
+ENG-Premier League,2526,Wolves,Pedro Lima,BRA,MF,19-313,2006,7,245,35,7.6,2.7,3,65,0,4,12,9,0.29,0,6,-6,-2.2,-1.15
+ENG-Premier League,2526,Wolves,Rodrigo Gomes,POR,"MF,FW",22-307,2003,20,795,40,24.5,8.8,7,69,1,13,24,4,0.55,10,16,-6,-0.68,0.61
+ENG-Premier League,2526,Wolves,Saheed Olagunju,NGA,DF,19-123,2007,0,,,,,0,,0,0,,5,,,,,,
+ENG-Premier League,2526,Wolves,Sam Johnstone,ENG,GK,33-046,1993,12,1080,90,33.3,12.0,12,90,12,0,,18,0.17,6,24,-18,-1.5,-0.54
+ENG-Premier League,2526,Wolves,Santiago Bueno,URU,DF,27-182,1998,27,2373,88,73.2,26.4,26,90,25,1,35,8,0.63,21,45,-24,-0.91,0.85
+ENG-Premier League,2526,Wolves,Sasa Kalajdzic,AUT,"FW,MF",28-307,1997,1,15,15,0.5,0.2,0,,0,1,15,1,0.0,1,0,1,6.0,7.17
+ENG-Premier League,2526,Wolves,Tawanda Chirewa,ZIM,MF,22-210,2003,2,27,14,0.8,0.3,0,,0,2,14,5,1.5,0,0,0,0.0,1.15
+ENG-Premier League,2526,Wolves,Temple Ojinnaka,ITA,MF,21-041,2005,0,,,,,0,,0,0,,2,,,,,,
+ENG-Premier League,2526,Wolves,Tolu Arokodare,NGA,FW,25-168,2000,31,1375,44,42.4,15.3,13,82,7,18,17,2,0.58,16,28,-12,-0.79,0.61
+ENG-Premier League,2526,Wolves,Tom Edozie,ENG,MF,19-357,2006,3,14,5,0.4,0.2,0,,0,3,5,6,0.67,1,0,1,6.43,7.6
+ENG-Premier League,2526,Wolves,Toti Gomes,POR,DF,27-114,1999,18,1399,78,43.2,15.5,17,82,12,1,1,6,0.28,7,33,-26,-1.67,-0.94
+ENG-Premier League,2526,Wolves,Yerson Mosquera,COL,DF,25-008,2001,25,1956,78,60.4,21.7,22,85,15,3,26,6,0.68,19,38,-19,-0.87,0.67

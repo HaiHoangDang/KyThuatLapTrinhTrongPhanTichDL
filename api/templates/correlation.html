@@ -1,0 +1,266 @@
+{% extends "base.html" %}
+
+{% set active_page = "correlation" %}
+
+{% block title %}Phân tích tương quan - PL Analytics{% endblock %}
+{% block page_title %}Phân tích tương quan giữa hiệu suất và giá trị cầu thủ{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+
+    <!-- Nhận định -->
+    <div class="insight-card mb-4">
+        <i class="fa-solid fa-lightbulb insight-icon"></i>
+        <p class="insight-text">
+            <strong>Câu hỏi phân tích chính:</strong>
+            Những chỉ số hiệu suất thi đấu nào có mối liên hệ rõ nhất với giá trị thị trường của cầu thủ?
+            Trang này tập trung vào tương quan giữa các chỉ số hiệu suất và
+            <strong>log giá trị thị trường</strong> để giảm ảnh hưởng của các cầu thủ có giá trị thị trường quá lớn.
+            Lưu ý: tương quan cho thấy mối liên hệ thống kê, không chứng minh quan hệ nhân quả.
+        </p>
+    </div>
+
+    <!-- Thẻ tóm tắt -->
+    <div class="row mb-4">
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="analytics-card metric-card">
+                <span class="metric-label">Chỉ số liên hệ mạnh nhất</span>
+                <h4 id="strongest-positive-feature">-</h4>
+                <p id="strongest-positive-value" class="metric-positive">-</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="analytics-card metric-card">
+                <span class="metric-label">Chỉ số liên hệ yếu nhất</span>
+                <h4 id="weakest-feature">-</h4>
+                <p id="weakest-value" class="metric-neutral">-</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="analytics-card metric-card">
+                <span class="metric-label">Số chỉ số phân tích</span>
+                <h4 id="feature-count">-</h4>
+                <p class="text-muted mb-0">Đặc trưng hiệu suất</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="analytics-card metric-card">
+                <span class="metric-label">Nhóm chỉ số nổi bật</span>
+                <h4 id="dominant-group">-</h4>
+                <p id="dominant-group-value" class="text-muted mb-0">-</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ chính -->
+    <div class="row">
+        <div class="col-lg-8 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-ranking-star"></i>
+                    Xếp hạng các chỉ số hiệu suất liên quan tới giá trị thị trường
+                </h5>
+                <p class="chart-subtitle">
+                    Các chỉ số được sắp xếp theo hệ số tương quan Pearson với log giá trị thị trường.
+                    Màu sắc thể hiện nhóm chỉ số: thời lượng thi đấu, tấn công, dứt điểm, phòng ngự hoặc tác động đội bóng.
+                </p>
+                <div id="chart-market-value-drivers" class="chart-container-large"></div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Mức liên hệ theo nhóm chỉ số
+                </h5>
+                <p class="chart-subtitle">
+                    Trung bình độ lớn tương quan tuyệt đối của từng nhóm đặc trưng.
+                </p>
+                <div id="chart-group-corr" class="chart-container-large"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ phụ -->
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    Tỷ trọng nhóm chỉ số trong các yếu tố nổi bật
+                </h5>
+                <p class="chart-subtitle">
+                    Cho biết nhóm đặc trưng nào xuất hiện nhiều trong các chỉ số có tương quan cao nhất.
+                </p>
+                <div id="chart-driver-category-breakdown" class="chart-container"></div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    Phân bố mức độ tương quan
+                </h5>
+                <p class="chart-subtitle">
+                    Số lượng đặc trưng được chia theo mức độ tương quan yếu, vừa và mạnh.
+                </p>
+                <div id="chart-strength-distribution" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tương quan theo vị trí -->
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-users"></i>
+                    Yếu tố nổi bật theo vị trí thi đấu
+                </h5>
+                <p class="chart-subtitle">
+                    Giá trị thị trường của tiền đạo, tiền vệ và hậu vệ có thể liên hệ với các nhóm chỉ số khác nhau.
+                    Vì vậy cần xem tương quan theo từng nhóm vị trí thay vì chỉ đọc kết quả tổng thể.
+                </p>
+
+                <div class="mb-3">
+                    <select id="select-position-correlation" class="form-select form-select-sm w-auto d-inline-block">
+                        <!-- Render động bằng JS -->
+                    </select>
+                </div>
+
+                <div id="chart-position-correlation" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Raw vs partial correlation -->
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Tương quan gốc vs tương quan đã kiểm soát
+                </h5>
+                <p class="chart-subtitle">
+                    So sánh tương quan ban đầu với tương quan sau khi kiểm soát các yếu tố nền như tuổi,
+                    thời lượng thi đấu, mức độ sẵn sàng và bối cảnh đội bóng. Phần này giúp đánh giá đặc trưng nào vẫn còn
+                    liên hệ với giá trị thị trường sau khi giảm bớt ảnh hưởng của các biến nền.
+                </p>
+
+                <div id="chart-raw-vs-partial" class="chart-container-large"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tương quan theo nhóm cầu thủ -->
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-object-group"></i>
+                    Yếu tố nổi bật theo nhóm cầu thủ K-Means
+                </h5>
+                <p class="chart-subtitle">
+                    Trong từng nhóm hồ sơ cầu thủ, các yếu tố liên hệ với giá trị thị trường có thể khác nhau.
+                    Ví dụ nhóm tấn công thường được định giá bởi kết quả tấn công, còn nhóm phòng ngự có thể phụ thuộc nhiều hơn vào thời lượng thi đấu và hành động phòng ngự.
+                </p>
+
+                <div class="mb-3">
+                    <select id="select-cluster-correlation" class="form-select form-select-sm w-auto d-inline-block">
+                        <!-- Render động bằng JS -->
+                    </select>
+                </div>
+
+                <div id="chart-cluster-correlation" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Diễn giải + bảng -->
+    <div class="row">
+        <div class="col-lg-5 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    Cách đọc kết quả
+                </h5>
+
+                <div class="interpretation-block">
+                    <div class="interpretation-item">
+                        <span class="dot dot-positive"></span>
+                        <div>
+                            <strong>Tương quan dương</strong>
+                            <p>Chỉ số càng cao thì giá trị thị trường có xu hướng càng cao.</p>
+                        </div>
+                    </div>
+
+                    <div class="interpretation-item">
+                        <span class="dot dot-neutral"></span>
+                        <div>
+                            <strong>Tương quan yếu</strong>
+                            <p>Chỉ số có ít liên hệ tuyến tính với giá trị thị trường.</p>
+                        </div>
+                    </div>
+
+                    <div class="interpretation-item">
+                        <span class="dot dot-warning"></span>
+                        <div>
+                            <strong>Lưu ý phân tích</strong>
+                            <p>
+                                Tương quan không chứng minh quan hệ nhân quả.
+                                Giá trị thị trường còn phụ thuộc tuổi, tiềm năng, danh tiếng, hợp đồng,
+                                vị trí, đội bóng và bối cảnh thị trường.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-note mt-3">
+                    <strong>Diễn giải nhanh:</strong>
+                    Nếu các đặc trưng về thời lượng thi đấu hoặc đóng góp tấn công đứng đầu,
+                    điều đó cho thấy thị trường thường đánh giá cao cầu thủ có vai trò ổn định
+                    và tạo ra đóng góp rõ ràng trên sân.
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-7 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title">
+                    <i class="fa-solid fa-table"></i>
+                    Bảng diễn giải tương quan
+                </h5>
+
+                <div class="table-responsive">
+                    <table id="table-corr" class="table table-striped table-hover w-100">
+                        <thead>
+                            <tr>
+                                <th>Hạng</th>
+                                <th>Chỉ số</th>
+                                <th>Nhóm</th>
+                                <th>Pearson</th>
+                                <th>Spearman</th>
+                                <th>Mức độ</th>
+                                <th>Diễn giải</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Render động bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/correlation.js?v=4"></script>
+{% endblock %}

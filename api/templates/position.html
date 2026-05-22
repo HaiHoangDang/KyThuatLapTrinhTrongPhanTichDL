@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% set active_page = "position" %}
+
+{% block title %}Phân tích theo vị trí - PL Analytics{% endblock %}
+{% block page_title %}Phân tích theo vị trí thi đấu{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    
+    <!-- Nhận định -->
+    <div class="insight-card">
+        <i class="fa-solid fa-lightbulb insight-icon"></i>
+        <p class="insight-text">
+            <strong>Nhận định chính:</strong> Mỗi vị trí có tín hiệu định giá khác nhau. Cầu thủ tấn công thường liên hệ mạnh với bàn thắng, kiến tạo và dứt điểm; trong khi hậu vệ và tiền vệ phòng ngự phụ thuộc nhiều hơn vào thời lượng thi đấu, đóng góp phòng ngự và vai trò trong đội.
+        </p>
+    </div>
+
+    <!-- Biểu đồ tổng quan theo vị trí -->
+    <div class="row">
+        <div class="col-lg-7 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-chart-line"></i> Hiệu suất tấn công và phòng ngự theo vị trí</h5>
+                <div id="chart-pos-metrics" class="chart-container"></div>
+            </div>
+        </div>
+        
+        <div class="col-lg-5 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-list-ol"></i> Yếu tố định giá nổi bật theo vị trí</h5>
+                <div class="mb-3">
+                    <label for="select-pos-chart" class="form-label visually-hidden">Chọn vị trí</label>
+                    <select id="select-pos-chart" class="form-select form-select-sm w-auto d-inline-block">
+                        <!-- Render động bằng JS -->
+                    </select>
+                </div>
+                <div id="chart-pos-features" class="chart-container" style="height: 330px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng dữ liệu -->
+    <div class="row">
+        <div class="col-12">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-table"></i> Thống kê tổng quan theo vị trí</h5>
+                <div class="table-responsive mt-3">
+                    <table id="table-position" class="table table-striped table-hover w-100">
+                        <thead>
+                            <tr>
+                                <th>Vị trí</th>
+                                <th>Bản ghi cầu thủ-mùa</th>
+                                <th>Cầu thủ</th>
+                                <th>Tuổi TB</th>
+                                <th>Trung vị giá trị</th>
+                                <th>Log giá trị TB</th>
+                                <th>G+A/90 TB</th>
+                                <th>Phòng ngự TB</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Render động bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/position.js?v=2"></script>
+{% endblock %}

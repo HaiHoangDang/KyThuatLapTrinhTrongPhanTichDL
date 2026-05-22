@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% set active_page = "overview" %}
+
+{% block title %}Tổng quan - PL Analytics{% endblock %}
+{% block page_title %}Tổng quan hệ thống phân tích{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <!-- KPI chính -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon blue">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="kpi-label">Tổng bản ghi cầu thủ-mùa</div>
+                <div class="kpi-value" id="kpi-total-records">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon green">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="kpi-label">Số cầu thủ</div>
+                <div class="kpi-value" id="kpi-unique-players">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon purple">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                </div>
+                <div class="kpi-label">Giá trị TB</div>
+                <div class="kpi-value" id="kpi-avg-mv">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon gold">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div class="kpi-label">Trung vị giá trị</div>
+                <div class="kpi-value" id="kpi-median-mv">-</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sơ đồ pipeline dữ liệu -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-network-wired"></i> Pipeline dữ liệu phân tích</h5>
+                <div class="pipeline-diagram mt-3">
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="pipeline-step-label">Nguồn dữ liệu<br><small class="text-muted">FBref, TM, Understat</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-gears"></i></div>
+                        <div class="pipeline-step-label">Quy trình ETL<br><small class="text-muted">Làm sạch & tạo đặc trưng</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-database"></i></div>
+                        <div class="pipeline-step-label">Kho dữ liệu<br><small class="text-muted">PostgreSQL</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="pipeline-step-label">Phân tích<br><small class="text-muted">KMeans & tương quan</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <div class="pipeline-step-label">Bảng điều khiển<br><small class="text-muted">FastAPI & UI</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ -->
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-street-view"></i> Giá trị thị trường theo vị trí</h5>
+                <div id="chart-mv-position" class="chart-container"></div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-users"></i> Giá trị thị trường theo nhóm cầu thủ</h5>
+                <div id="chart-mv-cluster" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/overview.js"></script>
+{% endblock %}

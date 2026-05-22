@@ -1,0 +1,8 @@
+﻿feature_group,feature_count,mean_abs_spearman,max_abs_spearman,strongest_feature
+attacking_volume,4,0.49560159109695207,0.5229046258698006,performance_g_plus_a
+playing_time,7,0.44579381956441005,0.5040099933627731,playing_time_min_pct
+shooting,6,0.43107754431927,0.5622355629693178,standard_sh
+defensive,3,0.4291031866425876,0.4463857235963778,performance_tklw
+attacking_per90,4,0.41394560972111805,0.4285689410565743,per90_g_plus_a
+player_context,1,0.2182044998640955,0.2182044998640955,age
+team_context,2,0.20469361994866436,0.32439840434295036,team_success_ppm

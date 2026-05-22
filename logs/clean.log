@@ -1,0 +1,56 @@
+2026-05-13 10:21:39 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw.csv
+2026-05-13 10:21:39 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\players_cleaned.csv
+2026-05-13 10:21:39 | INFO | etl.clean | Cleaning standard_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\standard_stats.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\standard_stats_cleaned.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Cleaning shooting_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\shooting_stats.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\shooting_stats_cleaned.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Cleaning playing_time from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\playing_time_stats.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\playing_time_cleaned.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Cleaning misc_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\misc_stats.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\misc_stats_cleaned.csv
+2026-05-13 10:21:40 | INFO | etl.clean | Cleaning stage completed
+2026-05-13 10:48:29 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw_v2.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\players_cleaned.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning standard_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\standard_stats.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\standard_stats_cleaned.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning shooting_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\shooting_stats.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\shooting_stats_cleaned.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning playing_time from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\playing_time_stats.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\playing_time_cleaned.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning misc_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\misc_stats.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\misc_stats_cleaned.csv
+2026-05-13 10:51:21 | INFO | etl.clean | Cleaning stage completed
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw_v2.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\players_cleaned.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning standard_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\standard_stats.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\standard_stats_cleaned.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning shooting_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\shooting_stats.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\shooting_stats_cleaned.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning playing_time from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\playing_time_stats.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\playing_time_cleaned.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning misc_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\misc_stats.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\misc_stats_cleaned.csv
+2026-05-13 10:52:52 | INFO | etl.clean | Cleaning stage completed
+2026-05-13 10:53:56 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw_v2.csv
+2026-05-13 10:53:56 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\players_cleaned.csv
+2026-05-13 10:53:56 | INFO | etl.clean | Cleaning standard_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\standard_stats.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\standard_stats_cleaned.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Cleaning shooting_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\shooting_stats.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\shooting_stats_cleaned.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Cleaning playing_time from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\playing_time_stats.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\playing_time_cleaned.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Cleaning misc_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\misc_stats.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\misc_stats_cleaned.csv
+2026-05-13 10:53:57 | INFO | etl.clean | Cleaning stage completed
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning market_value from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\transfermarkt\market_value_raw_v2.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\players_cleaned.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning standard_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\standard_stats.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\standard_stats_cleaned.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning shooting_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\shooting_stats.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\shooting_stats_cleaned.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning playing_time from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\playing_time_stats.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\playing_time_cleaned.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning misc_stats from C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\raw_data\fbref\misc_stats.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Saved C:\Class\Progaming for Data Analysts\DoAnCuoiKy\premier_league_analytics\processed_data\cleaned\misc_stats_cleaned.csv
+2026-05-13 12:52:16 | INFO | etl.clean | Cleaning stage completed

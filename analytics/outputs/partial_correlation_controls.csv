@@ -1,0 +1,28 @@
+﻿feature,controls,sample_size,partial_spearman,partial_spearman_p_value,abs_partial_spearman,feature_group
+team_success_ppm,"age, playing_time_90s, availability_ratio",840,0.35506897470571036,2.313397244791519e-26,0.35506897470571036,team_context
+standard_sh,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.34650846322225815,4.177521819625595e-25,0.34650846322225815,shooting
+age,"playing_time_90s, availability_ratio, team_success_ppm",840,-0.3292182700071389,1.1039120065429838e-22,0.3292182700071389,player_context
+standard_sot,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.32817799883773524,1.5268533728197052e-22,0.32817799883773524,shooting
+per90_g_plus_a,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.32248567208983847,8.810401833253338e-22,0.32248567208983847,attacking_per90
+goal_contribution_per90,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.3216460004951113,1.1374000661284482e-21,0.3216460004951113,attacking_per90
+per90_gls,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.30333110545585745,2.450899502954526e-19,0.30333110545585745,attacking_per90
+playing_time_mp,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.29387609920096414,3.3951267080629288e-18,0.29387609920096414,playing_time
+performance_g_plus_a,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.28968490839016986,1.0553905756880026e-17,0.28968490839016986,attacking_volume
+goal_contribution,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.28968490839016986,1.0553905756880026e-17,0.28968490839016986,attacking_volume
+shot_efficiency,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.28302021630386104,6.163893144100084e-17,0.28302021630386104,shooting
+performance_gls,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.2780065834338714,2.254017950091274e-16,0.2780065834338714,attacking_volume
+standard_sot_pct,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.26742667679861887,3.1900299280257063e-15,0.26742667679861887,shooting
+standard_g_per_sh,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.22054835001206194,1.0311178990552645e-10,0.22054835001206194,shooting
+standard_g_per_sot,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.2135161687372234,4.0705623992515064e-10,0.2135161687372234,shooting
+performance_ast,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.20572886409372237,1.7636728285166246e-09,0.20572886409372237,attacking_volume
+per90_ast,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.20342494517968238,2.6920934407211675e-09,0.20342494517968238,attacking_per90
+playing_time_90s,"age, availability_ratio, team_success_ppm",840,0.19824721767801376,6.840124611660201e-09,0.19824721767801376,playing_time
+playing_time_min_pct,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.1639353761424494,1.7830677772064165e-06,0.1639353761424494,playing_time
+availability_ratio,"age, playing_time_90s, team_success_ppm",840,0.13880385123850977,5.4258736334803374e-05,0.13880385123850977,playing_time
+minutes_per_match,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.06758192145540699,0.05022621429970936,0.06758192145540699,playing_time
+performance_int,"age, playing_time_90s, availability_ratio, team_success_ppm",840,-0.06597499934667969,0.05595672653417335,0.06597499934667969,defensive
+team_success_on_minus_off,"age, playing_time_90s, availability_ratio, team_success_ppm",840,-0.06245425112968859,0.07042504879622631,0.06245425112968859,team_context
+defensive_contribution,"age, playing_time_90s, availability_ratio, team_success_ppm",840,-0.046741411705435665,0.17592235854679258,0.046741411705435665,defensive
+playing_time_starts,"age, playing_time_90s, availability_ratio, team_success_ppm",840,-0.04359221299297597,0.20689806153445725,0.04359221299297597,playing_time
+playing_time_min,"age, playing_time_90s, availability_ratio, team_success_ppm",840,0.02840627029968529,0.41094493967120715,0.02840627029968529,playing_time
+performance_tklw,"age, playing_time_90s, availability_ratio, team_success_ppm",840,-0.00876472141448089,0.7997641427913806,0.00876472141448089,defensive

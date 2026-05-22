@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+lxml
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+pandas sqlalchemy psycopg2-binary
+
+

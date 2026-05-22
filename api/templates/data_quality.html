@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+
+{% set active_page = "data_quality" %}
+
+{% block title %}Chất lượng dữ liệu - PL Analytics{% endblock %}
+{% block page_title %}Chất lượng dữ liệu và độ tin cậy pipeline{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    
+    <div class="insight-card mb-4">
+        <i class="fa-solid fa-shield-halved insight-icon"></i>
+        <div class="insight-text">
+            <strong>Ghi chú quản trị dữ liệu:</strong> Các bản ghi thiếu nhãn nhóm không được tự suy diễn để tránh tạo thiên lệch. Những bản ghi này được loại an toàn khỏi các phân tích theo nhóm. Kho dữ liệu dựa trên quy trình ETL để tích hợp nhiều nguồn dữ liệu khác nhau như FBref, Transfermarkt và Understat.
+        </div>
+    </div>
+
+    <!-- KPI -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon blue"><i class="fa-solid fa-database"></i></div>
+                <div class="kpi-label">Tổng số dòng đã nạp</div>
+                <div class="kpi-value" id="dq-total">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon green"><i class="fa-solid fa-check-circle"></i></div>
+                <div class="kpi-label">Dòng có giá trị thị trường</div>
+                <div class="kpi-value" id="dq-mv">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon purple"><i class="fa-solid fa-chart-pie"></i></div>
+                <div class="kpi-label">Dòng có nhãn nhóm</div>
+                <div class="kpi-value" id="dq-cluster">-</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="analytics-card kpi-container">
+                <div class="kpi-icon gold"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="kpi-label">Dòng thiếu nhãn nhóm</div>
+                <div class="kpi-value" id="dq-missing-cluster">-</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Sơ đồ pipeline -->
+        <div class="col-lg-8 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-diagram-project"></i> Kiến trúc pipeline dữ liệu đầu cuối</h5>
+                
+                <div class="pipeline-diagram mt-3">
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-database"></i></div>
+                        <div class="pipeline-step-label">Nguồn dữ liệu<br><small class="text-muted">FBref, TM, Understat</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-gears"></i></div>
+                        <div class="pipeline-step-label">Pipeline ETL<br><small class="text-muted">Làm sạch & tạo đặc trưng</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-server"></i></div>
+                        <div class="pipeline-step-label">Kho dữ liệu<br><small class="text-muted">PostgreSQL</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="pipeline-step-label">Phân tích<br><small class="text-muted">Mô hình KMeans</small></div>
+                    </div>
+                    <div class="pipeline-connector"></div>
+                    <div class="pipeline-step">
+                        <div class="pipeline-step-icon"><i class="fa-solid fa-desktop"></i></div>
+                        <div class="pipeline-step-label">Bảng điều khiển<br><small class="text-muted">FastAPI & Jinja2</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Biểu đồ donut -->
+        <div class="col-lg-4 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-chart-donut"></i> Mức độ đầy đủ của nhãn nhóm</h5>
+                <div id="chart-completeness" class="chart-container" style="height: 300px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Từ điển bảng -->
+    <div class="row">
+        <div class="col-12">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-server"></i> Lược đồ kho dữ liệu PostgreSQL</h5>
+                <table class="table table-bordered mt-3">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Tên bảng</th>
+                            <th>Loại</th>
+                            <th>Mô tả</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>fact_player_season</code></td>
+                            <td>Bảng sự kiện</td>
+                            <td>Chỉ số trung tâm cho từng cầu thủ theo mùa, gồm bàn thắng, kiến tạo, phút thi đấu và các đặc trưng đã tính toán.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dim_player</code></td>
+                            <td>Bảng chiều</td>
+                            <td>Thuộc tính tĩnh của cầu thủ như tên, quốc tịch và năm sinh.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dim_team</code></td>
+                            <td>Bảng chiều</td>
+                            <td>Thông tin đội bóng và khóa ánh xạ liên quan.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dim_league</code></td>
+                            <td>Bảng chiều</td>
+                            <td>Thông tin giải đấu, bao gồm Premier League.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dim_season</code></td>
+                            <td>Bảng chiều</td>
+                            <td>Thông tin mùa giải, ví dụ 2022-2023.</td>
+                        </tr>
+                        <tr>
+                            <td><code>dim_market_value</code></td>
+                            <td>Bảng chiều</td>
+                            <td>Dữ liệu định giá từ Transfermarkt, được nối với dữ liệu cầu thủ qua các bảng ánh xạ.</td>
+                        </tr>
+                        <tr>
+                            <td><code>player_clusters</code></td>
+                            <td>Bảng mở rộng sự kiện</td>
+                            <td>Kết quả từ pipeline học máy KMeans, được gắn vào các bản ghi cầu thủ-mùa hiện có.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/data_quality.js"></script>
+{% endblock %}

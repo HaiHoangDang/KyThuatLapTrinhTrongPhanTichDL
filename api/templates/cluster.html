@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% set active_page = "cluster" %}
+
+{% block title %}Nhóm cầu thủ - PL Analytics{% endblock %}
+{% block page_title %}Phân nhóm hồ sơ cầu thủ{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    
+    <!-- Nhận định -->
+    <div class="insight-card mb-4">
+        <i class="fa-solid fa-lightbulb insight-icon"></i>
+        <p class="insight-text">
+            <strong>Nhận định từ mô hình học máy:</strong>
+            KMeans nhóm các bản ghi cầu thủ-mùa dựa trên chỉ số hiệu suất, không dựa trực tiếp vào tên vị trí.
+            Với K=3 hiện tại, các nhóm chính là cầu thủ xoay tua/ít phút, cầu thủ tấn công nổi bật,
+            và cầu thủ phòng ngự đá chính thường xuyên.
+        </p>
+    </div>
+
+    <!-- Thẻ nhóm cầu thủ -->
+    <div class="row mb-4">
+        <!-- Render động bằng JS -->
+        <div id="cluster-cards-container" class="row w-100 m-0"></div>
+    </div>
+
+    <div class="row">
+        <!-- Biểu đồ radar -->
+        <div class="col-lg-6 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-spider"></i> Hồ sơ hiệu suất theo nhóm</h5>
+                <div id="chart-radar" class="chart-container-large"></div>
+            </div>
+        </div>
+        
+        <!-- Phân bố vị trí theo nhóm -->
+        <div class="col-lg-6 mb-4">
+            <div class="analytics-card h-100">
+                <h5 class="card-title"><i class="fa-solid fa-chess-board"></i> Phân bố vị trí theo nhóm cầu thủ</h5>
+                <div id="chart-cluster-pos" class="chart-container-large"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Yếu tố định giá nổi bật -->
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-ranking-star"></i> Yếu tố định giá nổi bật theo nhóm</h5>
+                <div class="mb-3">
+                    <select id="select-cluster-chart" class="form-select form-select-sm w-auto d-inline-block">
+                        <!-- Render động bằng JS -->
+                    </select>
+                </div>
+                <div id="chart-cluster-features" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng tổng quan -->
+    <div class="row">
+        <div class="col-12">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-table"></i> Thống kê chi tiết theo nhóm</h5>
+                <div class="table-responsive mt-3">
+                    <table id="table-cluster" class="table table-striped table-hover w-100">
+                        <thead>
+                            <tr>
+                                <th>Nhóm</th>
+                                <th>Số bản ghi</th>
+                                <th>Giá trị TB</th>
+                                <th>Tuổi TB</th>
+                                <th>G+A/90</th>
+                                <th>Hiệu quả sút</th>
+                                <th>Đóng góp phòng ngự</th>
+                                <th>Số 90 phút</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Render động bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/cluster.js?v=2"></script>
+{% endblock %}

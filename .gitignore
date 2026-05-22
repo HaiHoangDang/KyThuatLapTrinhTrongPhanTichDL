@@ -1,0 +1,4 @@
+crawler/transfermarkt/chromium_profile_tm/
+__pycache__/
+*.pyc
+.env

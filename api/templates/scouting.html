@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% set active_page = "scouting" %}
+
+{% block title %}Gợi ý tuyển trạch - PL Analytics{% endblock %}
+{% block page_title %}Tuyển trạch: phát hiện chênh lệch định giá{% endblock %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    
+    <!-- Giải thích -->
+    <div class="insight-card mb-4">
+        <i class="fa-solid fa-bullseye insight-icon"></i>
+        <div class="insight-text">
+            <strong>Cách tính định giá:</strong> Giá trị kỳ vọng được tính bằng trung vị giá trị thị trường của các cầu thủ cùng <code>vị trí</code> và cùng <code>nhóm hồ sơ</code>.
+            <br>
+            Cầu thủ có giá trị thực thấp hơn đáng kể so với giá trị kỳ vọng có thể là cơ hội thị trường (<strong>đang bị định giá thấp</strong>). Cầu thủ có giá trị cao hơn rõ rệt so với nhóm tương đồng có thể là trường hợp <strong>đang bị định giá cao</strong>.
+        </div>
+    </div>
+
+    <!-- Biểu đồ -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="analytics-card">
+                <h5 class="card-title"><i class="fa-solid fa-scale-unbalanced"></i> Chênh lệch định giá nổi bật nhất</h5>
+                <div id="chart-valuation-gap" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bộ lọc mùa giải -->
+    <div class="filter-card mb-4">
+        <div class="row align-items-end">
+            <div class="col-md-3 col-lg-2">
+                <label for="scouting-season-filter" class="form-label">Mùa giải</label>
+                <select id="scouting-season-filter" class="form-select form-select-sm">
+                    <option value="2025-2026" selected>2025 - 2026</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng cầu thủ bị định giá thấp -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="analytics-card" style="border-top: 4px solid var(--accent-green)">
+                <h5 class="card-title text-success"><i class="fa-solid fa-arrow-trend-down"></i> Mục tiêu có thể đang bị định giá thấp</h5>
+                <div class="table-responsive mt-3">
+                    <table id="table-undervalued" class="table table-striped w-100">
+                        <thead>
+                            <tr>
+                                <th>Cầu thủ</th>
+                                <th>Đội bóng</th>
+                                <th>Mùa giải</th>
+                                <th>Vị trí</th>
+                                <th>Tuổi</th>
+                                <th>Nhóm</th>
+                                <th>Giá trị thực</th>
+                                <th>Giá trị kỳ vọng</th>
+                                <th>Chênh lệch (€)</th>
+                                <th>G+A/90</th>
+                                <th>Đóng góp phòng ngự</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Render động bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng cầu thủ bị định giá cao -->
+    <div class="row">
+        <div class="col-12">
+            <div class="analytics-card" style="border-top: 4px solid var(--accent-red)">
+                <h5 class="card-title text-danger"><i class="fa-solid fa-arrow-trend-up"></i> Hồ sơ có thể đang bị định giá cao</h5>
+                <div class="table-responsive mt-3">
+                    <table id="table-overvalued" class="table table-striped w-100">
+                        <thead>
+                            <tr>
+                                <th>Cầu thủ</th>
+                                <th>Đội bóng</th>
+                                <th>Mùa giải</th>
+                                <th>Vị trí</th>
+                                <th>Tuổi</th>
+                                <th>Nhóm</th>
+                                <th>Giá trị thực</th>
+                                <th>Giá trị kỳ vọng</th>
+                                <th>Chênh lệch (€)</th>
+                                <th>G+A/90</th>
+                                <th>Đóng góp phòng ngự</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Render động bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/scouting.js?v=2"></script>
+{% endblock %}
